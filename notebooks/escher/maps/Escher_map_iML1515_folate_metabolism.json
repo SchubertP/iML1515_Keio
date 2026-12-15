@@ -1,0 +1,5155 @@
+[
+    {
+        "map_name": "iML1515_folate_metabolism",
+        "map_id": "MVVPK2KXGUGH",
+        "map_description": "iML1515 folate metabolism",
+        "homepage": "https://escher.github.io",
+        "schema": "https://escher.github.io/escher/jsonschema/1-0-0#"
+    },
+    {
+        "reactions": {
+            "2076073": {
+                "name": "Methionine synthase",
+                "bigg_id": "METS",
+                "reversibility": false,
+                "label_x": 2931.779052734375,
+                "label_y": 2258.968505859375,
+                "gene_reaction_rule": "(b4019/metH/red or b3829/metE/red)",
+                "genes": [
+                    {
+                        "name": "metH",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0013140",
+                            "ecogene": "EG10587",
+                            "ncbigene": "948522",
+                            "ncbigi": "16131845",
+                            "refseq_locus_tag": "b4019",
+                            "refseq_name": "metH",
+                            "refseq_synonym": [
+                                "JW3979",
+                                "ECK4011"
+                            ],
+                            "uniprot": "P13009"
+                        },
+                        "bigg_id": "b4019/metH/red"
+                    },
+                    {
+                        "name": "metE",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0012520",
+                            "ecogene": "EG10584",
+                            "ncbigene": "948323",
+                            "ncbigi": "16131678",
+                            "refseq_locus_tag": "b3829",
+                            "refseq_name": "metE",
+                            "refseq_synonym": [
+                                "ECK3823",
+                                "metB12",
+                                "JW3805"
+                            ],
+                            "uniprot": "P25665"
+                        },
+                        "bigg_id": "b3829/metE/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "5mthf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "hcys__L_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "met__L_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "thf_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1308": {
+                        "from_node_id": "2076729",
+                        "to_node_id": "2076728",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1309": {
+                        "from_node_id": "2076730",
+                        "to_node_id": "2076729",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1310": {
+                        "from_node_id": "2076727",
+                        "to_node_id": "2076728",
+                        "b1": {
+                            "x": 2879.20458984375,
+                            "y": 2329.755859375
+                        },
+                        "b2": {
+                            "x": 2879.20458984375,
+                            "y": 2384.005859375
+                        }
+                    },
+                    "1311": {
+                        "from_node_id": "2076730",
+                        "to_node_id": "2076731",
+                        "b1": {
+                            "x": 2879.20458984375,
+                            "y": 2201.755859375
+                        },
+                        "b2": {
+                            "x": 2883.84423828125,
+                            "y": 2142.538330078125
+                        }
+                    },
+                    "1312": {
+                        "from_node_id": "2076732",
+                        "to_node_id": "2076728",
+                        "b1": {
+                            "x": 2906.112548828125,
+                            "y": 2345.287841796875
+                        },
+                        "b2": {
+                            "x": 2887.5947265625,
+                            "y": 2327.473876953125
+                        }
+                    },
+                    "1313": {
+                        "from_node_id": "2076730",
+                        "to_node_id": "2076733",
+                        "b1": {
+                            "x": 2879.20458984375,
+                            "y": 2201.755859375
+                        },
+                        "b2": {
+                            "x": 2923.037109375,
+                            "y": 2140.14404296875
+                        }
+                    },
+                    "1314": {
+                        "from_node_id": "2076730",
+                        "to_node_id": "2076734",
+                        "b1": {
+                            "x": 2858.06884765625,
+                            "y": 2098.785888671875
+                        },
+                        "b2": {
+                            "x": 2533.989013671875,
+                            "y": 2052.872802734375
+                        }
+                    }
+                }
+            },
+            "2076074": {
+                "name": "Dihydrofolate reductase",
+                "bigg_id": "DHFR",
+                "reversibility": true,
+                "label_x": 1714.635009765625,
+                "label_y": 2246.016845703125,
+                "gene_reaction_rule": "b0048/folA/ess",
+                "genes": [
+                    {
+                        "name": "folA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0000164",
+                            "ecogene": "EG10326",
+                            "ncbigene": "944790",
+                            "ncbigi": "16128042",
+                            "refseq_locus_tag": "b0048",
+                            "refseq_name": "folA",
+                            "refseq_synonym": [
+                                "ECK0049",
+                                "JW0047",
+                                "tmrA"
+                            ],
+                            "uniprot": "P0ABQ4"
+                        },
+                        "bigg_id": "b0048/folA/ess"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "dhf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "nadp_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "nadph_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "thf_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1315": {
+                        "from_node_id": "2076736",
+                        "to_node_id": "2076735",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1316": {
+                        "from_node_id": "2076737",
+                        "to_node_id": "2076736",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1317": {
+                        "from_node_id": "2076738",
+                        "to_node_id": "2076735",
+                        "b1": {
+                            "x": 1928.099853515625,
+                            "y": 2334.45263671875
+                        },
+                        "b2": {
+                            "x": 1928.099853515625,
+                            "y": 2388.70263671875
+                        }
+                    },
+                    "1318": {
+                        "from_node_id": "2076739",
+                        "to_node_id": "2076735",
+                        "b1": {
+                            "x": 1945.0196533203125,
+                            "y": 2335.17041015625
+                        },
+                        "b2": {
+                            "x": 1946.099853515625,
+                            "y": 2343.70263671875
+                        }
+                    },
+                    "1319": {
+                        "from_node_id": "2076737",
+                        "to_node_id": "2076740",
+                        "b1": {
+                            "x": 1928.099853515625,
+                            "y": 2206.45263671875
+                        },
+                        "b2": {
+                            "x": 1908.65673828125,
+                            "y": 2180.2275390625
+                        }
+                    },
+                    "1320": {
+                        "from_node_id": "2076741",
+                        "to_node_id": "2076735",
+                        "b1": {
+                            "x": 1900.82421875,
+                            "y": 2337.9716796875
+                        },
+                        "b2": {
+                            "x": 1910.099853515625,
+                            "y": 2343.70263671875
+                        }
+                    },
+                    "1321": {
+                        "from_node_id": "2076737",
+                        "to_node_id": "2076734",
+                        "b1": {
+                            "x": 1909.3126220703125,
+                            "y": 2104.7744140625
+                        },
+                        "b2": {
+                            "x": 2207.560302734375,
+                            "y": 2059.91796875
+                        }
+                    }
+                }
+            },
+            "2076075": {
+                "name": "Glycine hydroxymethyltransferase, reversible",
+                "bigg_id": "GHMT2r",
+                "reversibility": true,
+                "label_x": 2206.703125,
+                "label_y": 2429.25244140625,
+                "gene_reaction_rule": "b2551/glyA/red",
+                "genes": [
+                    {
+                        "name": "glyA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0008389",
+                            "ecogene": "EG10408",
+                            "ncbigene": "947022",
+                            "ncbigi": "16130476",
+                            "refseq_locus_tag": "b2551",
+                            "refseq_name": "glyA",
+                            "refseq_synonym": [
+                                "ECK2548",
+                                "JW2535"
+                            ],
+                            "uniprot": "P0A825"
+                        },
+                        "bigg_id": "b2551/glyA/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "gly_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "mlthf_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "ser__L_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "thf_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1322": {
+                        "from_node_id": "2076743",
+                        "to_node_id": "2076742",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1323": {
+                        "from_node_id": "2076744",
+                        "to_node_id": "2076743",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1324": {
+                        "from_node_id": "2076744",
+                        "to_node_id": "2076745",
+                        "b1": {
+                            "x": 2185.138916015625,
+                            "y": 2496.22265625
+                        },
+                        "b2": {
+                            "x": 2167.863525390625,
+                            "y": 2541.451171875
+                        }
+                    },
+                    "1325": {
+                        "from_node_id": "2076744",
+                        "to_node_id": "2076746",
+                        "b1": {
+                            "x": 2185.138916015625,
+                            "y": 2496.22265625
+                        },
+                        "b2": {
+                            "x": 2167.138916015625,
+                            "y": 2501.47265625
+                        }
+                    },
+                    "1326": {
+                        "from_node_id": "2076744",
+                        "to_node_id": "2076747",
+                        "b1": {
+                            "x": 2185.138916015625,
+                            "y": 2492.22265625
+                        },
+                        "b2": {
+                            "x": 2270.1083984375,
+                            "y": 2739.678466796875
+                        }
+                    },
+                    "1327": {
+                        "from_node_id": "2076748",
+                        "to_node_id": "2076742",
+                        "b1": {
+                            "x": 2175.732177734375,
+                            "y": 2338.354248046875
+                        },
+                        "b2": {
+                            "x": 2167.138916015625,
+                            "y": 2358.97265625
+                        }
+                    },
+                    "1328": {
+                        "from_node_id": "2076734",
+                        "to_node_id": "2076742",
+                        "b1": {
+                            "x": 2252.179931640625,
+                            "y": 2195.738525390625
+                        },
+                        "b2": {
+                            "x": 2185.138916015625,
+                            "y": 2313.97265625
+                        }
+                    }
+                }
+            },
+            "2076076": {
+                "name": "Glycine Cleavage System",
+                "bigg_id": "GLYCL",
+                "reversibility": false,
+                "label_x": 2461.227783203125,
+                "label_y": 2400.262451171875,
+                "gene_reaction_rule": "(b2904/gcvH/red and b2903/gcvP/red and b0116/lpd/del and b2905/gcvT/red)",
+                "genes": [
+                    {
+                        "name": "gcvH",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0009534",
+                            "ecogene": "EG10371",
+                            "ncbigene": "947393",
+                            "ncbigi": "16130806",
+                            "refseq_locus_tag": "b2904",
+                            "refseq_name": "gcvH",
+                            "refseq_synonym": [
+                                "JW2872",
+                                "ECK2899"
+                            ],
+                            "uniprot": "P0A6T9"
+                        },
+                        "bigg_id": "b2904/gcvH/red"
+                    },
+                    {
+                        "name": "gcvP",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0009531",
+                            "ecogene": "EG11810",
+                            "ncbigene": "947394",
+                            "ncbigi": "16130805",
+                            "refseq_locus_tag": "b2903",
+                            "refseq_name": "gcvP",
+                            "refseq_synonym": [
+                                "ECK2898",
+                                "JW2871"
+                            ],
+                            "uniprot": "P33195"
+                        },
+                        "bigg_id": "b2903/gcvP/red"
+                    },
+                    {
+                        "name": "lpd",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0000404",
+                            "ecogene": "EG10543",
+                            "ncbigene": "944854",
+                            "ncbigi": "16128109",
+                            "refseq_locus_tag": "b0116",
+                            "refseq_name": "lpd",
+                            "refseq_synonym": [
+                                "dhl",
+                                "lpdA",
+                                "ECK0115",
+                                "JW0112"
+                            ],
+                            "uniprot": "P0A9P0"
+                        },
+                        "bigg_id": "b0116/lpd/del"
+                    },
+                    {
+                        "name": "gcvT",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0009536",
+                            "ecogene": "EG11442",
+                            "ncbigene": "947390",
+                            "ncbigi": "16130807",
+                            "refseq_locus_tag": "b2905",
+                            "refseq_name": "gcvT",
+                            "refseq_synonym": [
+                                "JW2873",
+                                "ECK2900"
+                            ],
+                            "uniprot": "P27248"
+                        },
+                        "bigg_id": "b2905/gcvT/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "co2_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "gly_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "mlthf_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "nad_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "nadh_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "nh4_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "thf_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1329": {
+                        "from_node_id": "2076750",
+                        "to_node_id": "2076749",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1330": {
+                        "from_node_id": "2076751",
+                        "to_node_id": "2076750",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1331": {
+                        "from_node_id": "2076751",
+                        "to_node_id": "2076752",
+                        "b1": {
+                            "x": 2437.603515625,
+                            "y": 2500.51220703125
+                        },
+                        "b2": {
+                            "x": 2403.16455078125,
+                            "y": 2531.594482421875
+                        }
+                    },
+                    "1332": {
+                        "from_node_id": "2076753",
+                        "to_node_id": "2076749",
+                        "b1": {
+                            "x": 2369.499755859375,
+                            "y": 2330.937744140625
+                        },
+                        "b2": {
+                            "x": 2455.603515625,
+                            "y": 2363.26220703125
+                        }
+                    },
+                    "1333": {
+                        "from_node_id": "2076751",
+                        "to_node_id": "2076747",
+                        "b1": {
+                            "x": 2437.603515625,
+                            "y": 2496.51220703125
+                        },
+                        "b2": {
+                            "x": 2411.84228515625,
+                            "y": 2785.54443359375
+                        }
+                    },
+                    "1334": {
+                        "from_node_id": "2076755",
+                        "to_node_id": "2076749",
+                        "b1": {
+                            "x": 2430.544921875,
+                            "y": 2359.11865234375
+                        },
+                        "b2": {
+                            "x": 2450.1328125,
+                            "y": 2398.48828125
+                        }
+                    },
+                    "1335": {
+                        "from_node_id": "2076751",
+                        "to_node_id": "2076756",
+                        "b1": {
+                            "x": 2437.603515625,
+                            "y": 2500.51220703125
+                        },
+                        "b2": {
+                            "x": 2450.900390625,
+                            "y": 2519.8720703125
+                        }
+                    },
+                    "1336": {
+                        "from_node_id": "2076751",
+                        "to_node_id": "2076757",
+                        "b1": {
+                            "x": 2437.603515625,
+                            "y": 2500.51220703125
+                        },
+                        "b2": {
+                            "x": 2429.784423828125,
+                            "y": 2533.03369140625
+                        }
+                    },
+                    "1337": {
+                        "from_node_id": "2076734",
+                        "to_node_id": "2076749",
+                        "b1": {
+                            "x": 2444.733154296875,
+                            "y": 2177.633544921875
+                        },
+                        "b2": {
+                            "x": 2437.603515625,
+                            "y": 2318.26220703125
+                        }
+                    }
+                }
+            },
+            "2076077": {
+                "name": "5,10-methylenetetrahydrofolate reductase (NADH)",
+                "bigg_id": "MTHFR2",
+                "reversibility": false,
+                "label_x": 2905.946533203125,
+                "label_y": 2604.271728515625,
+                "gene_reaction_rule": "b3941/metF/red",
+                "genes": [
+                    {
+                        "name": "metF",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0012897",
+                            "ecogene": "EG10585",
+                            "ncbigene": "948432",
+                            "ncbigi": "16131779",
+                            "refseq_locus_tag": "b3941",
+                            "refseq_name": "metF",
+                            "refseq_synonym": [
+                                "ECK3933",
+                                "JW3913"
+                            ],
+                            "uniprot": "P0AEZ1"
+                        },
+                        "bigg_id": "b3941/metF/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "5mthf_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": -2
+                    },
+                    {
+                        "bigg_id": "mlthf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "nad_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "nadh_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1338": {
+                        "from_node_id": "2076759",
+                        "to_node_id": "2076758",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1339": {
+                        "from_node_id": "2076760",
+                        "to_node_id": "2076759",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1340": {
+                        "from_node_id": "2076760",
+                        "to_node_id": "2076727",
+                        "b1": {
+                            "x": 2879.20458984375,
+                            "y": 2555.755859375
+                        },
+                        "b2": {
+                            "x": 2879.20458984375,
+                            "y": 2501.505859375
+                        }
+                    },
+                    "1341": {
+                        "from_node_id": "2076761",
+                        "to_node_id": "2076758",
+                        "b1": {
+                            "x": 2897.991943359375,
+                            "y": 2740.11767578125
+                        },
+                        "b2": {
+                            "x": 2876.58056640625,
+                            "y": 2715.913818359375
+                        }
+                    },
+                    "1342": {
+                        "from_node_id": "2076747",
+                        "to_node_id": "2076758",
+                        "b1": {
+                            "x": 2466.0439453125,
+                            "y": 2860.185791015625
+                        },
+                        "b2": {
+                            "x": 2893.295166015625,
+                            "y": 2734.005859375
+                        }
+                    },
+                    "1343": {
+                        "from_node_id": "2076760",
+                        "to_node_id": "2076763",
+                        "b1": {
+                            "x": 2879.20458984375,
+                            "y": 2551.755859375
+                        },
+                        "b2": {
+                            "x": 2896.4306640625,
+                            "y": 2537.112060546875
+                        }
+                    },
+                    "1344": {
+                        "from_node_id": "2076764",
+                        "to_node_id": "2076758",
+                        "b1": {
+                            "x": 2884.970703125,
+                            "y": 2672.223876953125
+                        },
+                        "b2": {
+                            "x": 2897.20458984375,
+                            "y": 2689.005859375
+                        }
+                    }
+                }
+            },
+            "2076078": {
+                "name": "Thymidylate synthase",
+                "bigg_id": "TMDS",
+                "reversibility": false,
+                "label_x": 1708.2606201171875,
+                "label_y": 2632.125732421875,
+                "gene_reaction_rule": "b2827/thyA/red",
+                "genes": [
+                    {
+                        "name": "thyA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0009268",
+                            "ecogene": "EG11002",
+                            "ncbigene": "949035",
+                            "ncbigi": "16130731",
+                            "refseq_locus_tag": "b2827",
+                            "refseq_name": "thyA",
+                            "refseq_synonym": [
+                                "ECK2823",
+                                "JW2795"
+                            ],
+                            "uniprot": "P0A884"
+                        },
+                        "bigg_id": "b2827/thyA/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "dhf_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "dtmp_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "dump_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "mlthf_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1345": {
+                        "from_node_id": "2076766",
+                        "to_node_id": "2076765",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1346": {
+                        "from_node_id": "2076767",
+                        "to_node_id": "2076766",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1347": {
+                        "from_node_id": "2076767",
+                        "to_node_id": "2076738",
+                        "b1": {
+                            "x": 1928.099853515625,
+                            "y": 2560.45263671875
+                        },
+                        "b2": {
+                            "x": 1928.099853515625,
+                            "y": 2506.20263671875
+                        }
+                    },
+                    "1348": {
+                        "from_node_id": "2076767",
+                        "to_node_id": "2076768",
+                        "b1": {
+                            "x": 1928.099853515625,
+                            "y": 2556.45263671875
+                        },
+                        "b2": {
+                            "x": 1895.998046875,
+                            "y": 2540.94677734375
+                        }
+                    },
+                    "1349": {
+                        "from_node_id": "2076769",
+                        "to_node_id": "2076765",
+                        "b1": {
+                            "x": 1898.614501953125,
+                            "y": 2698.70849609375
+                        },
+                        "b2": {
+                            "x": 1915.227783203125,
+                            "y": 2689.856689453125
+                        }
+                    },
+                    "1350": {
+                        "from_node_id": "2076747",
+                        "to_node_id": "2076765",
+                        "b1": {
+                            "x": 2146.501708984375,
+                            "y": 2851.189453125
+                        },
+                        "b2": {
+                            "x": 1928.099853515625,
+                            "y": 2738.70263671875
+                        }
+                    }
+                }
+            },
+            "2076079": {
+                "name": "Methylenetetrahydrofolate dehydrogenase (NADP)",
+                "bigg_id": "MTHFD",
+                "reversibility": true,
+                "label_x": 2403.359375,
+                "label_y": 3052.4521484375,
+                "gene_reaction_rule": "b0529/folD/ess",
+                "genes": [
+                    {
+                        "name": "folD",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0001818",
+                            "ecogene": "EG10328",
+                            "ncbigene": "945221",
+                            "ncbigi": "16128513",
+                            "refseq_locus_tag": "b0529",
+                            "refseq_name": "folD",
+                            "refseq_synonym": [
+                                "ads",
+                                "JW0518",
+                                "ECK0522"
+                            ],
+                            "uniprot": "P24186"
+                        },
+                        "bigg_id": "b0529/folD/ess"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "methf_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "mlthf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "nadp_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "nadph_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1351": {
+                        "from_node_id": "2076772",
+                        "to_node_id": "2076771",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1352": {
+                        "from_node_id": "2076773",
+                        "to_node_id": "2076772",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1353": {
+                        "from_node_id": "2076773",
+                        "to_node_id": "2076774",
+                        "b1": {
+                            "x": 2371.94873046875,
+                            "y": 3114.298583984375
+                        },
+                        "b2": {
+                            "x": 2369.596923828125,
+                            "y": 3253.20849609375
+                        }
+                    },
+                    "1354": {
+                        "from_node_id": "2076747",
+                        "to_node_id": "2076771",
+                        "b1": {
+                            "x": 2371.94873046875,
+                            "y": 2990.298583984375
+                        },
+                        "b2": {
+                            "x": 2371.94873046875,
+                            "y": 2936.048583984375
+                        }
+                    },
+                    "1355": {
+                        "from_node_id": "2076775",
+                        "to_node_id": "2076771",
+                        "b1": {
+                            "x": 2339.8994140625,
+                            "y": 2985.0166015625
+                        },
+                        "b2": {
+                            "x": 2353.94873046875,
+                            "y": 2981.048583984375
+                        }
+                    },
+                    "1356": {
+                        "from_node_id": "2076773",
+                        "to_node_id": "2076776",
+                        "b1": {
+                            "x": 2371.94873046875,
+                            "y": 3115.734619140625
+                        },
+                        "b2": {
+                            "x": 2349.253662109375,
+                            "y": 3124.406005859375
+                        }
+                    }
+                }
+            },
+            "2076080": {
+                "name": "Methenyltetrahydrofolate cyclohydrolase",
+                "bigg_id": "MTHFC",
+                "reversibility": true,
+                "label_x": 2079.731689453125,
+                "label_y": 3366.352294921875,
+                "gene_reaction_rule": "b0529/folD/ess",
+                "genes": [
+                    {
+                        "name": "folD",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0001818",
+                            "ecogene": "EG10328",
+                            "ncbigene": "945221",
+                            "ncbigi": "16128513",
+                            "refseq_locus_tag": "b0529",
+                            "refseq_name": "folD",
+                            "refseq_synonym": [
+                                "ads",
+                                "JW0518",
+                                "ECK0522"
+                            ],
+                            "uniprot": "P24186"
+                        },
+                        "bigg_id": "b0529/folD/ess"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "10fthf_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "methf_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1357": {
+                        "from_node_id": "2076778",
+                        "to_node_id": "2076777",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1358": {
+                        "from_node_id": "2076779",
+                        "to_node_id": "2076778",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1359": {
+                        "from_node_id": "2076779",
+                        "to_node_id": "2076780",
+                        "b1": {
+                            "x": 2082.271484375,
+                            "y": 3314.146484375
+                        },
+                        "b2": {
+                            "x": 1955.8153076171875,
+                            "y": 3311.95849609375
+                        }
+                    },
+                    "1360": {
+                        "from_node_id": "2076781",
+                        "to_node_id": "2076777",
+                        "b1": {
+                            "x": 2212.459716796875,
+                            "y": 3304.903564453125
+                        },
+                        "b2": {
+                            "x": 2215.521484375,
+                            "y": 3324.59130859375
+                        }
+                    },
+                    "1361": {
+                        "from_node_id": "2076779",
+                        "to_node_id": "2076782",
+                        "b1": {
+                            "x": 2078.271484375,
+                            "y": 3314.146484375
+                        },
+                        "b2": {
+                            "x": 2052.838134765625,
+                            "y": 3308.7841796875
+                        }
+                    },
+                    "1362": {
+                        "from_node_id": "2076774",
+                        "to_node_id": "2076777",
+                        "b1": {
+                            "x": 2256.596923828125,
+                            "y": 3311.95849609375
+                        },
+                        "b2": {
+                            "x": 2260.521484375,
+                            "y": 3314.146484375
+                        }
+                    }
+                }
+            },
+            "2076085": {
+                "name": "Aminomethyltransferase",
+                "bigg_id": "FOMETRi",
+                "reversibility": false,
+                "label_x": 2488.62158203125,
+                "label_y": 3450.929931640625,
+                "gene_reaction_rule": "b2912/fau/red",
+                "genes": [
+                    {
+                        "name": "fau",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0009559",
+                            "ecogene": "EG11158",
+                            "ncbigene": "945167",
+                            "ncbigi": "49176282",
+                            "refseq_locus_tag": "b2912",
+                            "refseq_name": "fau",
+                            "refseq_synonym": [
+                                "ygfA",
+                                "JW2879",
+                                "ECK2907"
+                            ],
+                            "uniprot": "P0AC28"
+                        },
+                        "bigg_id": "b2912/fau/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "5fthf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "methf_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1387": {
+                        "from_node_id": "2076808",
+                        "to_node_id": "2076807",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1388": {
+                        "from_node_id": "2076809",
+                        "to_node_id": "2076808",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1389": {
+                        "from_node_id": "2076810",
+                        "to_node_id": "2076807",
+                        "b1": {
+                            "x": 2705.366943359375,
+                            "y": 3368.398681640625
+                        },
+                        "b2": {
+                            "x": 2684.364013671875,
+                            "y": 3380.15673828125
+                        }
+                    },
+                    "1390": {
+                        "from_node_id": "2076809",
+                        "to_node_id": "2076811",
+                        "b1": {
+                            "x": 2520.061767578125,
+                            "y": 3380.15673828125
+                        },
+                        "b2": {
+                            "x": 2507.274169921875,
+                            "y": 3382.53173828125
+                        }
+                    },
+                    "1391": {
+                        "from_node_id": "2076812",
+                        "to_node_id": "2076807",
+                        "b1": {
+                            "x": 2660.370849609375,
+                            "y": 3353.89990234375
+                        },
+                        "b2": {
+                            "x": 2650.30419921875,
+                            "y": 3385.0283203125
+                        }
+                    },
+                    "1392": {
+                        "from_node_id": "2076809",
+                        "to_node_id": "2076774",
+                        "b1": {
+                            "x": 2506.114013671875,
+                            "y": 3380.15673828125
+                        },
+                        "b2": {
+                            "x": 2428.346923828125,
+                            "y": 3344.8818359375
+                        }
+                    }
+                }
+            },
+            "2076086": {
+                "name": "Tetrahydrofolate aminomethyltransferase",
+                "bigg_id": "THFAT",
+                "reversibility": false,
+                "label_x": 2520.9245041106838,
+                "label_y": 3304.4092969907215,
+                "gene_reaction_rule": "b2551/glyA/red",
+                "genes": [
+                    {
+                        "name": "glyA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0008389",
+                            "ecogene": "EG10408",
+                            "ncbigene": "947022",
+                            "ncbigi": "16130476",
+                            "refseq_locus_tag": "b2551",
+                            "refseq_name": "glyA",
+                            "refseq_synonym": [
+                                "ECK2548",
+                                "JW2535"
+                            ],
+                            "uniprot": "P0A825"
+                        },
+                        "bigg_id": "b2551/glyA/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "5fthf_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "methf_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1393": {
+                        "from_node_id": "2076814",
+                        "to_node_id": "2076813",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1394": {
+                        "from_node_id": "2076815",
+                        "to_node_id": "2076814",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1395": {
+                        "from_node_id": "2076815",
+                        "to_node_id": "2076810",
+                        "b1": {
+                            "x": 2652.943003018721,
+                            "y": 3249.4748289270333
+                        },
+                        "b2": {
+                            "x": 2705.4453125,
+                            "y": 3264.925048828125
+                        }
+                    },
+                    "1396": {
+                        "from_node_id": "2076816",
+                        "to_node_id": "2076813",
+                        "b1": {
+                            "x": 2514.3142906813587,
+                            "y": 3248.2627431477267
+                        },
+                        "b2": {
+                            "x": 2519.580242467849,
+                            "y": 3247.71403872228
+                        }
+                    },
+                    "1397": {
+                        "from_node_id": "2076815",
+                        "to_node_id": "2076817",
+                        "b1": {
+                            "x": 2659.5068855087547,
+                            "y": 3257.141055911837
+                        },
+                        "b2": {
+                            "x": 2659.137367210489,
+                            "y": 3250.799632380095
+                        }
+                    },
+                    "1398": {
+                        "from_node_id": "2076774",
+                        "to_node_id": "2076813",
+                        "b1": {
+                            "x": 2431.041259108896,
+                            "y": 3278.482436929405
+                        },
+                        "b2": {
+                            "x": 2474.6966729061596,
+                            "y": 3254.4643420905977
+                        }
+                    }
+                }
+            },
+            "2076093": {
+                "name": "Phosphoribosylglycinamide formyltransferase",
+                "bigg_id": "GARFT",
+                "reversibility": true,
+                "label_x": 1441.185791015625,
+                "label_y": 3029.857666015625,
+                "gene_reaction_rule": "b2500/purN/red",
+                "genes": [
+                    {
+                        "name": "purN",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0008232",
+                            "ecogene": "EG10799",
+                            "ncbigene": "946973",
+                            "ncbigi": "16130425",
+                            "refseq_locus_tag": "b2500",
+                            "refseq_name": "purN",
+                            "refseq_synonym": [
+                                "ade",
+                                "ECK2496",
+                                "JW2485"
+                            ],
+                            "uniprot": "P08179"
+                        },
+                        "bigg_id": "b2500/purN/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "10fthf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "fgam_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "gar_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "thf_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1441": {
+                        "from_node_id": "2076862",
+                        "to_node_id": "2076861",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1442": {
+                        "from_node_id": "2076863",
+                        "to_node_id": "2076862",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1443": {
+                        "from_node_id": "2076780",
+                        "to_node_id": "2076861",
+                        "b1": {
+                            "x": 1880.483642578125,
+                            "y": 3043.868896484375
+                        },
+                        "b2": {
+                            "x": 1636.0721435546875,
+                            "y": 2982.7255859375
+                        }
+                    },
+                    "1444": {
+                        "from_node_id": "2076863",
+                        "to_node_id": "2076864",
+                        "b1": {
+                            "x": 1453.8221435546875,
+                            "y": 2982.7255859375
+                        },
+                        "b2": {
+                            "x": 1431.6859130859375,
+                            "y": 2979.568603515625
+                        }
+                    },
+                    "1445": {
+                        "from_node_id": "2076865",
+                        "to_node_id": "2076861",
+                        "b1": {
+                            "x": 1592.877197265625,
+                            "y": 2955.591796875
+                        },
+                        "b2": {
+                            "x": 1591.0721435546875,
+                            "y": 2964.7255859375
+                        }
+                    },
+                    "1446": {
+                        "from_node_id": "2076863",
+                        "to_node_id": "2076866",
+                        "b1": {
+                            "x": 1453.8221435546875,
+                            "y": 2982.7255859375
+                        },
+                        "b2": {
+                            "x": 1448.5721435546875,
+                            "y": 2964.7255859375
+                        }
+                    },
+                    "1447": {
+                        "from_node_id": "2076863",
+                        "to_node_id": "2076867",
+                        "b1": {
+                            "x": 1457.8221435546875,
+                            "y": 2982.7255859375
+                        },
+                        "b2": {
+                            "x": 1116.6690673828125,
+                            "y": 3041.51708984375
+                        }
+                    }
+                }
+            },
+            "2076094": {
+                "name": "Phosphoribosylaminoimidazolecarboxamide formyltransferase",
+                "bigg_id": "AICART",
+                "reversibility": true,
+                "label_x": 1439.1068115234375,
+                "label_y": 3197.26708984375,
+                "gene_reaction_rule": "b4006/purH/red",
+                "genes": [
+                    {
+                        "name": "purH",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0013097",
+                            "ecogene": "EG10795",
+                            "ncbigene": "948503",
+                            "ncbigi": "16131836",
+                            "refseq_locus_tag": "b4006",
+                            "refseq_name": "purH",
+                            "refseq_synonym": [
+                                "ECK3998",
+                                "JW3970"
+                            ],
+                            "uniprot": "P15639"
+                        },
+                        "bigg_id": "b4006/purH/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "10fthf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "aicar_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "fprica_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "thf_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1448": {
+                        "from_node_id": "2076869",
+                        "to_node_id": "2076868",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1449": {
+                        "from_node_id": "2076870",
+                        "to_node_id": "2076869",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1450": {
+                        "from_node_id": "2076780",
+                        "to_node_id": "2076868",
+                        "b1": {
+                            "x": 1800.5269775390625,
+                            "y": 3201.430419921875
+                        },
+                        "b2": {
+                            "x": 1638.423583984375,
+                            "y": 3156.748779296875
+                        }
+                    },
+                    "1451": {
+                        "from_node_id": "2076871",
+                        "to_node_id": "2076868",
+                        "b1": {
+                            "x": 1552.898681640625,
+                            "y": 3163.8037109375
+                        },
+                        "b2": {
+                            "x": 1593.423583984375,
+                            "y": 3138.748779296875
+                        }
+                    },
+                    "1452": {
+                        "from_node_id": "2076870",
+                        "to_node_id": "2076872",
+                        "b1": {
+                            "x": 1456.173583984375,
+                            "y": 3156.748779296875
+                        },
+                        "b2": {
+                            "x": 1441.5169677734375,
+                            "y": 3155.21044921875
+                        }
+                    },
+                    "1453": {
+                        "from_node_id": "2076870",
+                        "to_node_id": "2076867",
+                        "b1": {
+                            "x": 1460.173583984375,
+                            "y": 3156.748779296875
+                        },
+                        "b2": {
+                            "x": 1203.6806640625,
+                            "y": 3199.07861328125
+                        }
+                    }
+                }
+            },
+            "2076095": {
+                "name": "Formyltetrahydrofolate deformylase",
+                "bigg_id": "FTHFD",
+                "reversibility": false,
+                "label_x": 1446.5968017578125,
+                "label_y": 3478.8720703125,
+                "gene_reaction_rule": "b1232/purU/red",
+                "genes": [
+                    {
+                        "name": "purU",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0004138",
+                            "ecogene": "EG11819",
+                            "ncbigene": "945827",
+                            "ncbigi": "16129193",
+                            "refseq_locus_tag": "b1232",
+                            "refseq_name": "purU",
+                            "refseq_synonym": [
+                                "tgs",
+                                "ychI",
+                                "JW1220",
+                                "ECK1227"
+                            ],
+                            "uniprot": "P37051"
+                        },
+                        "bigg_id": "b1232/purU/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "10fthf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "for_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "thf_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1454": {
+                        "from_node_id": "2076875",
+                        "to_node_id": "2076874",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1455": {
+                        "from_node_id": "2076876",
+                        "to_node_id": "2076875",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1456": {
+                        "from_node_id": "2076780",
+                        "to_node_id": "2076874",
+                        "b1": {
+                            "x": 1850.998291015625,
+                            "y": 3410.166259765625
+                        },
+                        "b2": {
+                            "x": 1626.3997802734375,
+                            "y": 3422.9580078125
+                        }
+                    },
+                    "1457": {
+                        "from_node_id": "2076876",
+                        "to_node_id": "2076877",
+                        "b1": {
+                            "x": 1444.1497802734375,
+                            "y": 3422.9580078125
+                        },
+                        "b2": {
+                            "x": 1442.215576171875,
+                            "y": 3429.6416015625
+                        }
+                    },
+                    "1458": {
+                        "from_node_id": "2076878",
+                        "to_node_id": "2076874",
+                        "b1": {
+                            "x": 1619.1187744140625,
+                            "y": 3425.473388671875
+                        },
+                        "b2": {
+                            "x": 1599.347412109375,
+                            "y": 3426.75146484375
+                        }
+                    },
+                    "1459": {
+                        "from_node_id": "2076876",
+                        "to_node_id": "2076879",
+                        "b1": {
+                            "x": 1444.1497802734375,
+                            "y": 3422.9580078125
+                        },
+                        "b2": {
+                            "x": 1369.427734375,
+                            "y": 3438.934814453125
+                        }
+                    },
+                    "1460": {
+                        "from_node_id": "2076876",
+                        "to_node_id": "2076867",
+                        "b1": {
+                            "x": 1448.1497802734375,
+                            "y": 3422.9580078125
+                        },
+                        "b2": {
+                            "x": 1200.2427978515625,
+                            "y": 3428.53857421875
+                        }
+                    }
+                }
+            },
+            "2076097": {
+                "name": "UDP-L-Ara4N formyltransferase",
+                "bigg_id": "ULA4NFT",
+                "reversibility": false,
+                "label_x": 1419.6043701171875,
+                "label_y": 3355.40234375,
+                "gene_reaction_rule": "b2255/arnA/red",
+                "genes": [
+                    {
+                        "name": "arnA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0007460",
+                            "ecogene": "EG14091",
+                            "ncbigene": "947683",
+                            "ncbigi": "16130190",
+                            "refseq_locus_tag": "b2255",
+                            "refseq_name": "arnA",
+                            "refseq_synonym": [
+                                "pmrI",
+                                "yfbG",
+                                "SAF",
+                                "ECK2248",
+                                "pbgP3",
+                                "JW2249"
+                            ],
+                            "uniprot": "P77398"
+                        },
+                        "bigg_id": "b2255/arnA/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "10fthf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "thf_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "udpLa4fn_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "udpLa4n_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1469": {
+                        "from_node_id": "2076890",
+                        "to_node_id": "2076889",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1470": {
+                        "from_node_id": "2076891",
+                        "to_node_id": "2076890",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1471": {
+                        "from_node_id": "2076780",
+                        "to_node_id": "2076889",
+                        "b1": {
+                            "x": 1784.0653076171875,
+                            "y": 3311.95849609375
+                        },
+                        "b2": {
+                            "x": 1621.9620361328125,
+                            "y": 3314.31005859375
+                        }
+                    },
+                    "1472": {
+                        "from_node_id": "2076891",
+                        "to_node_id": "2076892",
+                        "b1": {
+                            "x": 1439.7120361328125,
+                            "y": 3314.31005859375
+                        },
+                        "b2": {
+                            "x": 1365.5380859375,
+                            "y": 3306.05322265625
+                        }
+                    },
+                    "1473": {
+                        "from_node_id": "2076891",
+                        "to_node_id": "2076867",
+                        "b1": {
+                            "x": 1443.7120361328125,
+                            "y": 3314.31005859375
+                        },
+                        "b2": {
+                            "x": 1189.5704345703125,
+                            "y": 3302.5517578125
+                        }
+                    },
+                    "1474": {
+                        "from_node_id": "2076891",
+                        "to_node_id": "2076894",
+                        "b1": {
+                            "x": 1439.7120361328125,
+                            "y": 3314.31005859375
+                        },
+                        "b2": {
+                            "x": 1418.0003662109375,
+                            "y": 3303.364990234375
+                        }
+                    },
+                    "1475": {
+                        "from_node_id": "2076895",
+                        "to_node_id": "2076889",
+                        "b1": {
+                            "x": 1559.9537353515625,
+                            "y": 3321.364990234375
+                        },
+                        "b2": {
+                            "x": 1576.9620361328125,
+                            "y": 3312.771728515625
+                        }
+                    }
+                }
+            },
+            "2076099": {
+                "name": "3-methyl-2-oxobutanoate hydroxymethyltransferase",
+                "bigg_id": "MOHMT",
+                "reversibility": false,
+                "label_x": 2664.906494140625,
+                "label_y": 2397.1280517578125,
+                "gene_reaction_rule": "b0134/panB/red",
+                "genes": [
+                    {
+                        "name": "panB",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0000467",
+                            "ecogene": "EG11675",
+                            "ncbigene": "944839",
+                            "ncbigi": "16128127",
+                            "refseq_locus_tag": "b0134",
+                            "refseq_name": "panB",
+                            "refseq_synonym": [
+                                "ECK0133",
+                                "panA",
+                                "JW0130"
+                            ],
+                            "uniprot": "P31057"
+                        },
+                        "bigg_id": "b0134/panB/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "2dhp_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "3mob_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "mlthf_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "thf_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1483": {
+                        "from_node_id": "2076904",
+                        "to_node_id": "2076903",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1484": {
+                        "from_node_id": "2076905",
+                        "to_node_id": "2076904",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1485": {
+                        "from_node_id": "2076905",
+                        "to_node_id": "2076906",
+                        "b1": {
+                            "x": 2645.6943359375,
+                            "y": 2367.3431396484375
+                        },
+                        "b2": {
+                            "x": 2660.59521484375,
+                            "y": 2344.1622314453125
+                        }
+                    },
+                    "1486": {
+                        "from_node_id": "2076907",
+                        "to_node_id": "2076903",
+                        "b1": {
+                            "x": 2639.475830078125,
+                            "y": 2507.0311279296875
+                        },
+                        "b2": {
+                            "x": 2663.6943359375,
+                            "y": 2502.0291748046875
+                        }
+                    },
+                    "1487": {
+                        "from_node_id": "2076908",
+                        "to_node_id": "2076903",
+                        "b1": {
+                            "x": 2667.4931640625,
+                            "y": 2570.7435302734375
+                        },
+                        "b2": {
+                            "x": 2652.0517578125,
+                            "y": 2504.5931396484375
+                        }
+                    },
+                    "1488": {
+                        "from_node_id": "2076747",
+                        "to_node_id": "2076903",
+                        "b1": {
+                            "x": 2522.42626953125,
+                            "y": 2739.0367431640625
+                        },
+                        "b2": {
+                            "x": 2655.10107421875,
+                            "y": 2627.1981201171875
+                        }
+                    },
+                    "1489": {
+                        "from_node_id": "2076905",
+                        "to_node_id": "2076734",
+                        "b1": {
+                            "x": 2640.990966796875,
+                            "y": 2209.0782470703125
+                        },
+                        "b2": {
+                            "x": 2531.83251953125,
+                            "y": 2130.43212890625
+                        }
+                    }
+                }
+            },
+            "2076100": {
+                "name": "Dihydrofolate synthase",
+                "bigg_id": "DHFS",
+                "reversibility": false,
+                "label_x": 1385.3389892578125,
+                "label_y": 2508.4921875,
+                "gene_reaction_rule": "b2315/folC/ess",
+                "genes": [
+                    {
+                        "name": "folC",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0007645",
+                            "ecogene": "EG10327",
+                            "ncbigene": "945451",
+                            "ncbigi": "16130250",
+                            "refseq_locus_tag": "b2315",
+                            "refseq_name": "folC",
+                            "refseq_synonym": [
+                                "ECK2309",
+                                "dedC",
+                                "JW2312"
+                            ],
+                            "uniprot": "P08192"
+                        },
+                        "bigg_id": "b2315/folC/ess"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "adp_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "atp_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "dhf_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "dhpt_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "glu__L_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "pi_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1490": {
+                        "from_node_id": "2076911",
+                        "to_node_id": "2076910",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1491": {
+                        "from_node_id": "2076912",
+                        "to_node_id": "2076911",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1492": {
+                        "from_node_id": "2076912",
+                        "to_node_id": "2076913",
+                        "b1": {
+                            "x": 1567.4716796875,
+                            "y": 2440.397705078125
+                        },
+                        "b2": {
+                            "x": 1598.2017822265625,
+                            "y": 2421.91650390625
+                        }
+                    },
+                    "1493": {
+                        "from_node_id": "2076914",
+                        "to_node_id": "2076910",
+                        "b1": {
+                            "x": 1417.96728515625,
+                            "y": 2455.714111328125
+                        },
+                        "b2": {
+                            "x": 1426.3758544921875,
+                            "y": 2445.577880859375
+                        }
+                    },
+                    "1494": {
+                        "from_node_id": "2076912",
+                        "to_node_id": "2076738",
+                        "b1": {
+                            "x": 1563.4716796875,
+                            "y": 2440.397705078125
+                        },
+                        "b2": {
+                            "x": 1869.349853515625,
+                            "y": 2447.45263671875
+                        }
+                    },
+                    "1495": {
+                        "from_node_id": "2076915",
+                        "to_node_id": "2076910",
+                        "b1": {
+                            "x": 1326.5916748046875,
+                            "y": 2440.397705078125
+                        },
+                        "b2": {
+                            "x": 1385.2216796875,
+                            "y": 2440.397705078125
+                        }
+                    },
+                    "1496": {
+                        "from_node_id": "2076916",
+                        "to_node_id": "2076910",
+                        "b1": {
+                            "x": 1417.5240478515625,
+                            "y": 2431.423828125
+                        },
+                        "b2": {
+                            "x": 1437.9136962890625,
+                            "y": 2437.78125
+                        }
+                    },
+                    "1497": {
+                        "from_node_id": "2076912",
+                        "to_node_id": "2076917",
+                        "b1": {
+                            "x": 1567.4716796875,
+                            "y": 2440.397705078125
+                        },
+                        "b2": {
+                            "x": 1626.0330810546875,
+                            "y": 2445.7509765625
+                        }
+                    },
+                    "1498": {
+                        "from_node_id": "2076912",
+                        "to_node_id": "2076918",
+                        "b1": {
+                            "x": 1567.4716796875,
+                            "y": 2440.397705078125
+                        },
+                        "b2": {
+                            "x": 1603.9781494140625,
+                            "y": 2446.564208984375
+                        }
+                    }
+                }
+            },
+            "2076101": {
+                "name": "Dihydropteroate synthase",
+                "bigg_id": "DHPS2",
+                "reversibility": false,
+                "label_x": 1228.5916748046875,
+                "label_y": 2275.397705078125,
+                "gene_reaction_rule": "b3177/folP/ess",
+                "genes": [
+                    {
+                        "name": "folP",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0010441",
+                            "ecogene": "EG50011",
+                            "ncbigene": "947691",
+                            "ncbigi": "90111553",
+                            "refseq_locus_tag": "b3177",
+                            "refseq_name": "folP",
+                            "refseq_synonym": [
+                                "dhpS",
+                                "ECK3166",
+                                "JW3144"
+                            ],
+                            "uniprot": "P0AC13"
+                        },
+                        "bigg_id": "b3177/folP/ess"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "4abz_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "6hmhptpp_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "dhpt_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "ppi_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1499": {
+                        "from_node_id": "2076920",
+                        "to_node_id": "2076919",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1500": {
+                        "from_node_id": "2076921",
+                        "to_node_id": "2076920",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1501": {
+                        "from_node_id": "2076922",
+                        "to_node_id": "2076919",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 2203.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 2149.147705078125
+                        }
+                    },
+                    "1502": {
+                        "from_node_id": "2076923",
+                        "to_node_id": "2076919",
+                        "b1": {
+                            "x": 1378.2164306640625,
+                            "y": 2107.682861328125
+                        },
+                        "b2": {
+                            "x": 1231.5916748046875,
+                            "y": 2194.147705078125
+                        }
+                    },
+                    "1503": {
+                        "from_node_id": "2076921",
+                        "to_node_id": "2076915",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 2327.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 2381.647705078125
+                        }
+                    },
+                    "1504": {
+                        "from_node_id": "2076921",
+                        "to_node_id": "2076924",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 2331.397705078125
+                        },
+                        "b2": {
+                            "x": 1231.5916748046875,
+                            "y": 2336.647705078125
+                        }
+                    }
+                }
+            },
+            "2076102": {
+                "name": "4-aminobenzoate synthase",
+                "bigg_id": "ADCL",
+                "reversibility": false,
+                "label_x": 1237.343994140625,
+                "label_y": 1890.388671875,
+                "gene_reaction_rule": "(b1096/pabC/red or b4039/ubiC/red)",
+                "genes": [
+                    {
+                        "name": "pabC",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0003709",
+                            "ecogene": "EG11493",
+                            "ncbigene": "946647",
+                            "ncbigi": "16129059",
+                            "refseq_locus_tag": "b1096",
+                            "refseq_name": "pabC",
+                            "refseq_synonym": [
+                                "JW1082",
+                                "ECK1082"
+                            ],
+                            "uniprot": "P28305"
+                        },
+                        "bigg_id": "b1096/pabC/red"
+                    },
+                    {
+                        "name": "ubiC",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0013227",
+                            "ecogene": "EG11369",
+                            "ncbigene": "948545",
+                            "ncbigi": "90111677",
+                            "refseq_locus_tag": "b4039",
+                            "refseq_name": "ubiC",
+                            "refseq_synonym": [
+                                "ECK4031",
+                                "JW5713",
+                                "sdgG?"
+                            ],
+                            "uniprot": "P26602"
+                        },
+                        "bigg_id": "b4039/ubiC/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "4abz_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "4adcho_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "pyr_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1505": {
+                        "from_node_id": "2076926",
+                        "to_node_id": "2076925",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1506": {
+                        "from_node_id": "2076927",
+                        "to_node_id": "2076926",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1507": {
+                        "from_node_id": "2076927",
+                        "to_node_id": "2076922",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 1977.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 2031.647705078125
+                        }
+                    },
+                    "1508": {
+                        "from_node_id": "2076928",
+                        "to_node_id": "2076925",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 1853.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 1799.147705078125
+                        }
+                    },
+                    "1509": {
+                        "from_node_id": "2076927",
+                        "to_node_id": "2076929",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 1981.397705078125
+                        },
+                        "b2": {
+                            "x": 1195.5916748046875,
+                            "y": 1986.647705078125
+                        }
+                    },
+                    "1510": {
+                        "from_node_id": "2076927",
+                        "to_node_id": "2076930",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 1981.397705078125
+                        },
+                        "b2": {
+                            "x": 1231.5916748046875,
+                            "y": 1986.647705078125
+                        }
+                    }
+                }
+            },
+            "2076103": {
+                "name": "4-amino-4-deoxychorismate synthase",
+                "bigg_id": "ADCS",
+                "reversibility": false,
+                "label_x": 1241.7200927734375,
+                "label_y": 1553.51708984375,
+                "gene_reaction_rule": "(b1812/pabB/red and b3360/pabA/red)",
+                "genes": [
+                    {
+                        "name": "pabB",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0006031",
+                            "ecogene": "EG10683",
+                            "ncbigene": "946337",
+                            "ncbigi": "16129766",
+                            "refseq_locus_tag": "b1812",
+                            "refseq_name": "pabB",
+                            "refseq_synonym": [
+                                "ECK1810",
+                                "JW1801"
+                            ],
+                            "uniprot": "P05041"
+                        },
+                        "bigg_id": "b1812/pabB/red"
+                    },
+                    {
+                        "name": "pabA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0010983",
+                            "ecogene": "EG10682",
+                            "ncbigene": "947873",
+                            "ncbigi": "16131239",
+                            "refseq_locus_tag": "b3360",
+                            "refseq_name": "pabA",
+                            "refseq_synonym": [
+                                "ECK3348",
+                                "JW3323"
+                            ],
+                            "uniprot": "P00903"
+                        },
+                        "bigg_id": "b3360/pabA/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "4adcho_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "chor_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "gln__L_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "glu__L_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1511": {
+                        "from_node_id": "2076932",
+                        "to_node_id": "2076931",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1512": {
+                        "from_node_id": "2076933",
+                        "to_node_id": "2076932",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1513": {
+                        "from_node_id": "2076933",
+                        "to_node_id": "2076928",
+                        "b1": {
+                            "x": 1212.3096923828125,
+                            "y": 1633.8074951171875
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 1681.647705078125
+                        }
+                    },
+                    "1514": {
+                        "from_node_id": "2076934",
+                        "to_node_id": "2076931",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 1503.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 1449.147705078125
+                        }
+                    },
+                    "1515": {
+                        "from_node_id": "2076935",
+                        "to_node_id": "2076931",
+                        "b1": {
+                            "x": 1236.6671142578125,
+                            "y": 1489.141845703125
+                        },
+                        "b2": {
+                            "x": 1231.5916748046875,
+                            "y": 1494.147705078125
+                        }
+                    },
+                    "1516": {
+                        "from_node_id": "2076933",
+                        "to_node_id": "2076936",
+                        "b1": {
+                            "x": 1225.12939453125,
+                            "y": 1633.961669921875
+                        },
+                        "b2": {
+                            "x": 1231.5916748046875,
+                            "y": 1636.647705078125
+                        }
+                    }
+                }
+            },
+            "2076104": {
+                "name": "6-hydroxymethyl-dihydropterin pyrophosphokinase",
+                "bigg_id": "HPPK2",
+                "reversibility": false,
+                "label_x": 1530.69091796875,
+                "label_y": 1923.1505126953125,
+                "gene_reaction_rule": "b0142/folK/ess",
+                "genes": [
+                    {
+                        "name": "folK",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0000491",
+                            "ecogene": "EG11374",
+                            "ncbigene": "948792",
+                            "ncbigi": "16128135",
+                            "refseq_locus_tag": "b0142",
+                            "refseq_name": "folK",
+                            "refseq_synonym": [
+                                "ECK0141",
+                                "JW0138"
+                            ],
+                            "uniprot": "P26281"
+                        },
+                        "bigg_id": "b0142/folK/ess"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "6hmhpt_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "6hmhptpp_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "amp_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "atp_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1517": {
+                        "from_node_id": "2076938",
+                        "to_node_id": "2076937",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1518": {
+                        "from_node_id": "2076939",
+                        "to_node_id": "2076938",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1519": {
+                        "from_node_id": "2076940",
+                        "to_node_id": "2076937",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1859.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 1805.65283203125
+                        }
+                    },
+                    "1520": {
+                        "from_node_id": "2076939",
+                        "to_node_id": "2076923",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1983.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 2038.15283203125
+                        }
+                    },
+                    "1521": {
+                        "from_node_id": "2076939",
+                        "to_node_id": "2076941",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1987.90283203125
+                        },
+                        "b2": {
+                            "x": 1480.1864013671875,
+                            "y": 1993.15283203125
+                        }
+                    },
+                    "1522": {
+                        "from_node_id": "2076942",
+                        "to_node_id": "2076937",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1855.90283203125
+                        },
+                        "b2": {
+                            "x": 1516.1864013671875,
+                            "y": 1850.65283203125
+                        }
+                    },
+                    "1523": {
+                        "from_node_id": "2076939",
+                        "to_node_id": "2076943",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1987.90283203125
+                        },
+                        "b2": {
+                            "x": 1516.1864013671875,
+                            "y": 1993.15283203125
+                        }
+                    }
+                }
+            },
+            "2076105": {
+                "name": "Dihydroneopterin aldolase reversible",
+                "bigg_id": "DHNPA2r",
+                "reversibility": true,
+                "label_x": 1513.1864013671875,
+                "label_y": 1581.90283203125,
+                "gene_reaction_rule": "b3058/folB/del",
+                "genes": [
+                    {
+                        "name": "folB",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0010036",
+                            "ecogene": "EG11673",
+                            "ncbigene": "947544",
+                            "ncbigi": "90111533",
+                            "refseq_locus_tag": "b3058",
+                            "refseq_name": "folB",
+                            "refseq_synonym": [
+                                "JW3030",
+                                "ygiG",
+                                "ECK3048"
+                            ],
+                            "uniprot": "P0AC16"
+                        },
+                        "bigg_id": "b3058/folB/del"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "6hmhpt_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "dhnpt_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "gcald_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1524": {
+                        "from_node_id": "2076945",
+                        "to_node_id": "2076944",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1525": {
+                        "from_node_id": "2076946",
+                        "to_node_id": "2076945",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1526": {
+                        "from_node_id": "2076946",
+                        "to_node_id": "2076940",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1633.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 1688.15283203125
+                        }
+                    },
+                    "1527": {
+                        "from_node_id": "2076947",
+                        "to_node_id": "2076944",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1509.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 1455.65283203125
+                        }
+                    },
+                    "1528": {
+                        "from_node_id": "2076946",
+                        "to_node_id": "2076948",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1637.90283203125
+                        },
+                        "b2": {
+                            "x": 1516.1864013671875,
+                            "y": 1643.15283203125
+                        }
+                    }
+                }
+            },
+            "2076106": {
+                "name": "Dihydroneopterin monophosphate dephosphorylase",
+                "bigg_id": "DNMPPA",
+                "reversibility": false,
+                "label_x": 1513.1864013671875,
+                "label_y": 1231.90283203125,
+                "gene_reaction_rule": "",
+                "genes": [],
+                "metabolites": [
+                    {
+                        "bigg_id": "dhnpt_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "dhpmp_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "pi_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1529": {
+                        "from_node_id": "2076950",
+                        "to_node_id": "2076949",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1530": {
+                        "from_node_id": "2076951",
+                        "to_node_id": "2076950",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1531": {
+                        "from_node_id": "2076951",
+                        "to_node_id": "2076947",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1283.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 1338.15283203125
+                        }
+                    },
+                    "1532": {
+                        "from_node_id": "2076952",
+                        "to_node_id": "2076949",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1159.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 1105.65283203125
+                        }
+                    },
+                    "1533": {
+                        "from_node_id": "2076953",
+                        "to_node_id": "2076949",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1155.90283203125
+                        },
+                        "b2": {
+                            "x": 1516.1864013671875,
+                            "y": 1150.65283203125
+                        }
+                    },
+                    "1534": {
+                        "from_node_id": "2076951",
+                        "to_node_id": "2076954",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 1287.90283203125
+                        },
+                        "b2": {
+                            "x": 1516.1864013671875,
+                            "y": 1293.15283203125
+                        }
+                    }
+                }
+            },
+            "2076107": {
+                "name": "Dihydroneopterin triphosphate pyrophosphatase",
+                "bigg_id": "DNTPPA",
+                "reversibility": false,
+                "label_x": 1528.570068359375,
+                "label_y": 860.7550659179688,
+                "gene_reaction_rule": "(b1865/nudB/red or b0099/mutT/red)",
+                "genes": [
+                    {
+                        "name": "nudB",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0006223",
+                            "ecogene": "EG11138",
+                            "ncbigene": "946383",
+                            "ncbigi": "16129818",
+                            "refseq_locus_tag": "b1865",
+                            "refseq_name": "nudB",
+                            "refseq_synonym": [
+                                "yebD",
+                                "ntpA",
+                                "ECK1866",
+                                "orf17",
+                                "JW1854"
+                            ],
+                            "uniprot": "P0AFC0"
+                        },
+                        "bigg_id": "b1865/nudB/red"
+                    },
+                    {
+                        "name": "mutT",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0000346",
+                            "ecogene": "EG10626",
+                            "ncbigene": "944824",
+                            "ncbigi": "16128092",
+                            "refseq_locus_tag": "b0099",
+                            "refseq_name": "mutT",
+                            "refseq_synonym": [
+                                "JW0097",
+                                "nudA",
+                                "ECK0100"
+                            ],
+                            "uniprot": "P08337"
+                        },
+                        "bigg_id": "b0099/mutT/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "ahdt_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "dhpmp_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "ppi_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1535": {
+                        "from_node_id": "2076956",
+                        "to_node_id": "2076955",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1536": {
+                        "from_node_id": "2076957",
+                        "to_node_id": "2076956",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1537": {
+                        "from_node_id": "2076958",
+                        "to_node_id": "2076955",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 809.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 755.65283203125
+                        }
+                    },
+                    "1538": {
+                        "from_node_id": "2076957",
+                        "to_node_id": "2076952",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 933.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 988.15283203125
+                        }
+                    },
+                    "1539": {
+                        "from_node_id": "2076959",
+                        "to_node_id": "2076955",
+                        "b1": {
+                            "x": 1508.442138671875,
+                            "y": 805.90283203125
+                        },
+                        "b2": {
+                            "x": 1505.9306640625,
+                            "y": 816.0364990234375
+                        }
+                    },
+                    "1540": {
+                        "from_node_id": "2076957",
+                        "to_node_id": "2076960",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 937.90283203125
+                        },
+                        "b2": {
+                            "x": 1480.1864013671875,
+                            "y": 943.15283203125
+                        }
+                    },
+                    "1541": {
+                        "from_node_id": "2076957",
+                        "to_node_id": "2076961",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 937.90283203125
+                        },
+                        "b2": {
+                            "x": 1516.1864013671875,
+                            "y": 943.15283203125
+                        }
+                    }
+                }
+            },
+            "2076108": {
+                "name": "GTP cyclohydrolase I",
+                "bigg_id": "GTPCI",
+                "reversibility": false,
+                "label_x": 1526.0062255859375,
+                "label_y": 528.058837890625,
+                "gene_reaction_rule": "b2153/folE/ess",
+                "genes": [
+                    {
+                        "name": "folE",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0007117",
+                            "ecogene": "EG11375",
+                            "ncbigene": "949040",
+                            "ncbigi": "16130091",
+                            "refseq_locus_tag": "b2153",
+                            "refseq_name": "folE",
+                            "refseq_synonym": [
+                                "ECK2146",
+                                "JW2140"
+                            ],
+                            "uniprot": "P0A6T5"
+                        },
+                        "bigg_id": "b2153/folE/ess"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "ahdt_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "for_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "gtp_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1542": {
+                        "from_node_id": "2076963",
+                        "to_node_id": "2076962",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1543": {
+                        "from_node_id": "2076964",
+                        "to_node_id": "2076963",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1544": {
+                        "from_node_id": "2076964",
+                        "to_node_id": "2076958",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 583.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 638.15283203125
+                        }
+                    },
+                    "1545": {
+                        "from_node_id": "2076964",
+                        "to_node_id": "2076965",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 587.90283203125
+                        },
+                        "b2": {
+                            "x": 1480.1864013671875,
+                            "y": 593.15283203125
+                        }
+                    },
+                    "1546": {
+                        "from_node_id": "2076966",
+                        "to_node_id": "2076962",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 459.90283203125
+                        },
+                        "b2": {
+                            "x": 1498.1864013671875,
+                            "y": 405.65283203125
+                        }
+                    },
+                    "1547": {
+                        "from_node_id": "2076967",
+                        "to_node_id": "2076962",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 455.90283203125
+                        },
+                        "b2": {
+                            "x": 1516.1864013671875,
+                            "y": 450.65283203125
+                        }
+                    },
+                    "1548": {
+                        "from_node_id": "2076964",
+                        "to_node_id": "2076968",
+                        "b1": {
+                            "x": 1498.1864013671875,
+                            "y": 587.90283203125
+                        },
+                        "b2": {
+                            "x": 1516.1864013671875,
+                            "y": 593.15283203125
+                        }
+                    }
+                }
+            },
+            "2076109": {
+                "name": "Chorismate synthase",
+                "bigg_id": "CHORS",
+                "reversibility": false,
+                "label_x": 1237.3438720703125,
+                "label_y": 1206.5439453125,
+                "gene_reaction_rule": "b2329/aroC/red",
+                "genes": [
+                    {
+                        "name": "aroC",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0007693",
+                            "ecogene": "EG10075",
+                            "ncbigene": "946814",
+                            "ncbigi": "16130264",
+                            "refseq_locus_tag": "b2329",
+                            "refseq_name": "aroC",
+                            "refseq_synonym": [
+                                "ECK2323",
+                                "JW2326"
+                            ],
+                            "uniprot": "P12008"
+                        },
+                        "bigg_id": "b2329/aroC/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "3psme_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "chor_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "pi_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1549": {
+                        "from_node_id": "2076970",
+                        "to_node_id": "2076969",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1550": {
+                        "from_node_id": "2076971",
+                        "to_node_id": "2076970",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1551": {
+                        "from_node_id": "2076972",
+                        "to_node_id": "2076969",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 1153.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 1099.147705078125
+                        }
+                    },
+                    "1552": {
+                        "from_node_id": "2076971",
+                        "to_node_id": "2076934",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 1277.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 1331.647705078125
+                        }
+                    },
+                    "1553": {
+                        "from_node_id": "2076971",
+                        "to_node_id": "2076973",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 1281.397705078125
+                        },
+                        "b2": {
+                            "x": 1262.3590087890625,
+                            "y": 1304.5953369140625
+                        }
+                    }
+                }
+            },
+            "2076110": {
+                "name": "3-phosphoshikimate 1-carboxyvinyltransferase",
+                "bigg_id": "PSCVT",
+                "reversibility": true,
+                "label_x": 1236.2835693359375,
+                "label_y": 870.269775390625,
+                "gene_reaction_rule": "b0908/aroA/red",
+                "genes": [
+                    {
+                        "name": "aroA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0003095",
+                            "ecogene": "EG10073",
+                            "ncbigene": "945528",
+                            "ncbigi": "16128875",
+                            "refseq_locus_tag": "b0908",
+                            "refseq_name": "aroA",
+                            "refseq_synonym": [
+                                "ECK0899",
+                                "JW0891"
+                            ],
+                            "uniprot": "P0A6D3"
+                        },
+                        "bigg_id": "b0908/aroA/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "3psme_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "pep_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "pi_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "skm5p_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1554": {
+                        "from_node_id": "2076975",
+                        "to_node_id": "2076974",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1555": {
+                        "from_node_id": "2076976",
+                        "to_node_id": "2076975",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1556": {
+                        "from_node_id": "2076976",
+                        "to_node_id": "2076972",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 927.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 981.647705078125
+                        }
+                    },
+                    "1557": {
+                        "from_node_id": "2076977",
+                        "to_node_id": "2076974",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 799.397705078125
+                        },
+                        "b2": {
+                            "x": 1231.5916748046875,
+                            "y": 794.147705078125
+                        }
+                    },
+                    "1558": {
+                        "from_node_id": "2076976",
+                        "to_node_id": "2076978",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 931.397705078125
+                        },
+                        "b2": {
+                            "x": 1231.5916748046875,
+                            "y": 936.647705078125
+                        }
+                    },
+                    "1559": {
+                        "from_node_id": "2076979",
+                        "to_node_id": "2076974",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 803.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 749.147705078125
+                        }
+                    }
+                }
+            },
+            "2076111": {
+                "name": "Shikimate kinase",
+                "bigg_id": "SHKK",
+                "reversibility": false,
+                "label_x": 1246.539306640625,
+                "label_y": 509.3778076171875,
+                "gene_reaction_rule": "(b3390/aroK/red or b0388/aroL/red)",
+                "genes": [
+                    {
+                        "name": "aroK",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0011069",
+                            "ecogene": "EG10081",
+                            "ncbigene": "2847759",
+                            "ncbigi": "90111581",
+                            "refseq_locus_tag": "b3390",
+                            "refseq_name": "aroK",
+                            "refseq_synonym": [
+                                "JW5947",
+                                "ECK3377"
+                            ],
+                            "uniprot": "P0A6D7"
+                        },
+                        "bigg_id": "b3390/aroK/red"
+                    },
+                    {
+                        "name": "aroL",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0001353",
+                            "ecogene": "EG10082",
+                            "ncbigene": "945031",
+                            "ncbigi": "16128373",
+                            "refseq_locus_tag": "b0388",
+                            "refseq_name": "aroL",
+                            "refseq_synonym": [
+                                "JW0379",
+                                "ECK0383"
+                            ],
+                            "uniprot": "P0A6E1"
+                        },
+                        "bigg_id": "b0388/aroL/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "adp_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "atp_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "skm5p_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "skm_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1560": {
+                        "from_node_id": "2076981",
+                        "to_node_id": "2076980",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1561": {
+                        "from_node_id": "2076982",
+                        "to_node_id": "2076981",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1562": {
+                        "from_node_id": "2076982",
+                        "to_node_id": "2076983",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 581.397705078125
+                        },
+                        "b2": {
+                            "x": 1195.5916748046875,
+                            "y": 586.647705078125
+                        }
+                    },
+                    "1563": {
+                        "from_node_id": "2076984",
+                        "to_node_id": "2076980",
+                        "b1": {
+                            "x": 1228.9676513671875,
+                            "y": 441.709716796875
+                        },
+                        "b2": {
+                            "x": 1231.5916748046875,
+                            "y": 444.147705078125
+                        }
+                    },
+                    "1564": {
+                        "from_node_id": "2076982",
+                        "to_node_id": "2076985",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 581.397705078125
+                        },
+                        "b2": {
+                            "x": 1231.5916748046875,
+                            "y": 586.647705078125
+                        }
+                    },
+                    "1565": {
+                        "from_node_id": "2076982",
+                        "to_node_id": "2076979",
+                        "b1": {
+                            "x": 1213.5916748046875,
+                            "y": 577.397705078125
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 631.647705078125
+                        }
+                    },
+                    "1566": {
+                        "from_node_id": "2076986",
+                        "to_node_id": "2076980",
+                        "b1": {
+                            "x": 1215.513671875,
+                            "y": 463.0076904296875
+                        },
+                        "b2": {
+                            "x": 1213.5916748046875,
+                            "y": 399.147705078125
+                        }
+                    }
+                }
+            },
+            "2076112": {
+                "name": "Chorismate mutase",
+                "bigg_id": "CHORM",
+                "reversibility": false,
+                "label_x": 944.8304443359375,
+                "label_y": 1315.3887939453125,
+                "gene_reaction_rule": "(b2599/pheA/red or b2600/tyrA/red)",
+                "genes": [
+                    {
+                        "name": "pheA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0008545",
+                            "ecogene": "EG10707",
+                            "ncbigene": "947081",
+                            "ncbigi": "16130520",
+                            "refseq_locus_tag": "b2599",
+                            "refseq_name": "pheA",
+                            "refseq_synonym": [
+                                "JW2580",
+                                "ECK2596"
+                            ],
+                            "uniprot": "P0A9J8"
+                        },
+                        "bigg_id": "b2599/pheA/red"
+                    },
+                    {
+                        "name": "tyrA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0008547",
+                            "ecogene": "EG11039",
+                            "ncbigene": "947115",
+                            "ncbigi": "16130521",
+                            "refseq_locus_tag": "b2600",
+                            "refseq_name": "tyrA",
+                            "refseq_synonym": [
+                                "JW2581",
+                                "ECK2597"
+                            ],
+                            "uniprot": "P07023"
+                        },
+                        "bigg_id": "b2600/tyrA/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "chor_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "pphn_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1567": {
+                        "from_node_id": "2076988",
+                        "to_node_id": "2076987",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1568": {
+                        "from_node_id": "2076989",
+                        "to_node_id": "2076988",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1569": {
+                        "from_node_id": "2076934",
+                        "to_node_id": "2076987",
+                        "b1": {
+                            "x": 1100.5916748046875,
+                            "y": 1390.397705078125
+                        },
+                        "b2": {
+                            "x": 1154.8416748046875,
+                            "y": 1390.397705078125
+                        }
+                    },
+                    "1570": {
+                        "from_node_id": "2076989",
+                        "to_node_id": "2076990",
+                        "b1": {
+                            "x": 976.5916748046875,
+                            "y": 1390.397705078125
+                        },
+                        "b2": {
+                            "x": 922.3416748046875,
+                            "y": 1390.397705078125
+                        }
+                    }
+                }
+            },
+            "2076113": {
+                "name": "Prephenate dehydratase",
+                "bigg_id": "PPNDH",
+                "reversibility": false,
+                "label_x": 891.7200317382812,
+                "label_y": 1575.397705078125,
+                "gene_reaction_rule": "b2599/pheA/red",
+                "genes": [
+                    {
+                        "name": "pheA",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0008545",
+                            "ecogene": "EG10707",
+                            "ncbigene": "947081",
+                            "ncbigi": "16130520",
+                            "refseq_locus_tag": "b2599",
+                            "refseq_name": "pheA",
+                            "refseq_synonym": [
+                                "JW2580",
+                                "ECK2596"
+                            ],
+                            "uniprot": "P0A9J8"
+                        },
+                        "bigg_id": "b2599/pheA/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "co2_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "h2o_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "h_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "phpyr_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "pphn_c",
+                        "coefficient": -1
+                    }
+                ],
+                "segments": {
+                    "1571": {
+                        "from_node_id": "2076992",
+                        "to_node_id": "2076991",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1572": {
+                        "from_node_id": "2076993",
+                        "to_node_id": "2076992",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1573": {
+                        "from_node_id": "2076993",
+                        "to_node_id": "2076994",
+                        "b1": {
+                            "x": 863.5916748046875,
+                            "y": 1631.397705078125
+                        },
+                        "b2": {
+                            "x": 881.5916748046875,
+                            "y": 1636.647705078125
+                        }
+                    },
+                    "1574": {
+                        "from_node_id": "2076993",
+                        "to_node_id": "2076995",
+                        "b1": {
+                            "x": 863.5916748046875,
+                            "y": 1631.397705078125
+                        },
+                        "b2": {
+                            "x": 845.5916748046875,
+                            "y": 1636.647705078125
+                        }
+                    },
+                    "1575": {
+                        "from_node_id": "2076996",
+                        "to_node_id": "2076991",
+                        "b1": {
+                            "x": 854.6178588867188,
+                            "y": 1489.141845703125
+                        },
+                        "b2": {
+                            "x": 860.9754028320312,
+                            "y": 1522.35107421875
+                        }
+                    },
+                    "1576": {
+                        "from_node_id": "2076993",
+                        "to_node_id": "2076997",
+                        "b1": {
+                            "x": 863.5916748046875,
+                            "y": 1627.397705078125
+                        },
+                        "b2": {
+                            "x": 863.5916748046875,
+                            "y": 1681.647705078125
+                        }
+                    },
+                    "1577": {
+                        "from_node_id": "2076990",
+                        "to_node_id": "2076991",
+                        "b1": {
+                            "x": 863.5916748046875,
+                            "y": 1503.397705078125
+                        },
+                        "b2": {
+                            "x": 863.5916748046875,
+                            "y": 1449.147705078125
+                        }
+                    }
+                }
+            },
+            "2076114": {
+                "name": "Phenylalanine transaminase",
+                "bigg_id": "PHETA1",
+                "reversibility": true,
+                "label_x": 887.3439331054688,
+                "label_y": 1925.397705078125,
+                "gene_reaction_rule": "(b4054/tyrB/red or b0928/aspC/red or b3770/ilvE/red)",
+                "genes": [
+                    {
+                        "name": "tyrB",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0013278",
+                            "ecogene": "EG11040",
+                            "ncbigene": "948563",
+                            "ncbigi": "16131880",
+                            "refseq_locus_tag": "b4054",
+                            "refseq_name": "tyrB",
+                            "refseq_synonym": [
+                                "JW4014",
+                                "ECK4046"
+                            ],
+                            "uniprot": "P04693"
+                        },
+                        "bigg_id": "b4054/tyrB/red"
+                    },
+                    {
+                        "name": "aspC",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0003150",
+                            "ecogene": "EG10096",
+                            "ncbigene": "945553",
+                            "ncbigi": "16128895",
+                            "refseq_locus_tag": "b0928",
+                            "refseq_name": "aspC",
+                            "refseq_synonym": [
+                                "JW0911",
+                                "ECK0919"
+                            ],
+                            "uniprot": "P00509"
+                        },
+                        "bigg_id": "b0928/aspC/red"
+                    },
+                    {
+                        "name": "ilvE",
+                        "annotation": {
+                            "sbo": "SBO:0000243",
+                            "asap": "ABE-0012316",
+                            "ecogene": "EG10497",
+                            "ncbigene": "948278",
+                            "ncbigi": "49176403",
+                            "refseq_locus_tag": "b3770",
+                            "refseq_name": "ilvE",
+                            "refseq_synonym": [
+                                "JW5606",
+                                "ECK3762"
+                            ],
+                            "uniprot": "P0AB80"
+                        },
+                        "bigg_id": "b3770/ilvE/red"
+                    }
+                ],
+                "metabolites": [
+                    {
+                        "bigg_id": "akg_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "glu__L_c",
+                        "coefficient": 1
+                    },
+                    {
+                        "bigg_id": "phe__L_c",
+                        "coefficient": -1
+                    },
+                    {
+                        "bigg_id": "phpyr_c",
+                        "coefficient": 1
+                    }
+                ],
+                "segments": {
+                    "1578": {
+                        "from_node_id": "2076999",
+                        "to_node_id": "2076998",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1579": {
+                        "from_node_id": "2077000",
+                        "to_node_id": "2076999",
+                        "b1": null,
+                        "b2": null
+                    },
+                    "1580": {
+                        "from_node_id": "2077001",
+                        "to_node_id": "2076998",
+                        "b1": {
+                            "x": 844.362060546875,
+                            "y": 1987.8076171875
+                        },
+                        "b2": {
+                            "x": 860.9754028320312,
+                            "y": 1984.083740234375
+                        }
+                    },
+                    "1581": {
+                        "from_node_id": "2077000",
+                        "to_node_id": "2077002",
+                        "b1": {
+                            "x": 863.5916748046875,
+                            "y": 1849.397705078125
+                        },
+                        "b2": {
+                            "x": 845.5916748046875,
+                            "y": 1844.147705078125
+                        }
+                    },
+                    "1582": {
+                        "from_node_id": "2077003",
+                        "to_node_id": "2076998",
+                        "b1": {
+                            "x": 861.0277709960938,
+                            "y": 2001.7552490234375
+                        },
+                        "b2": {
+                            "x": 863.5916748046875,
+                            "y": 2031.647705078125
+                        }
+                    },
+                    "1583": {
+                        "from_node_id": "2077000",
+                        "to_node_id": "2076997",
+                        "b1": {
+                            "x": 863.5916748046875,
+                            "y": 1853.397705078125
+                        },
+                        "b2": {
+                            "x": 863.5916748046875,
+                            "y": 1799.147705078125
+                        }
+                    }
+                }
+            }
+        },
+        "nodes": {
+            "2076727": {
+                "node_type": "metabolite",
+                "x": 2879.20458984375,
+                "y": 2442.755859375,
+                "bigg_id": "5mthf_c",
+                "name": "5-Methyltetrahydrofolate",
+                "label_x": 2904.20458984375,
+                "label_y": 2442.755859375,
+                "node_is_primary": true
+            },
+            "2076728": {
+                "node_type": "multimarker",
+                "x": 2879.20458984375,
+                "y": 2287.755859375
+            },
+            "2076729": {
+                "node_type": "midmarker",
+                "x": 2879.20458984375,
+                "y": 2267.755859375
+            },
+            "2076730": {
+                "node_type": "multimarker",
+                "x": 2879.20458984375,
+                "y": 2247.755859375
+            },
+            "2076731": {
+                "node_type": "metabolite",
+                "x": 2916.935791015625,
+                "y": 2093.265625,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 2916.192626953125,
+                "label_y": 2067.469970703125,
+                "node_is_primary": false
+            },
+            "2076732": {
+                "node_type": "metabolite",
+                "x": 2959.20458984375,
+                "y": 2372.755859375,
+                "bigg_id": "hcys__L_c",
+                "name": "L-Homocysteine",
+                "label_x": 2974.20458984375,
+                "label_y": 2372.755859375,
+                "node_is_primary": false
+            },
+            "2076733": {
+                "node_type": "metabolite",
+                "x": 2985.037109375,
+                "y": 2106.39404296875,
+                "bigg_id": "met__L_c",
+                "name": "L-Methionine",
+                "label_x": 3000.037109375,
+                "label_y": 2106.39404296875,
+                "node_is_primary": false
+            },
+            "2076734": {
+                "node_type": "metabolite",
+                "x": 2393.08447265625,
+                "y": 2027.00048828125,
+                "bigg_id": "thf_c",
+                "name": "5,6,7,8-Tetrahydrofolate",
+                "label_x": 2382.15234375,
+                "label_y": 1983.1824951171875,
+                "node_is_primary": true
+            },
+            "2076735": {
+                "node_type": "multimarker",
+                "x": 1928.099853515625,
+                "y": 2292.45263671875
+            },
+            "2076736": {
+                "node_type": "midmarker",
+                "x": 1928.099853515625,
+                "y": 2272.45263671875
+            },
+            "2076737": {
+                "node_type": "multimarker",
+                "x": 1928.099853515625,
+                "y": 2252.45263671875
+            },
+            "2076738": {
+                "node_type": "metabolite",
+                "x": 1928.099853515625,
+                "y": 2447.45263671875,
+                "bigg_id": "dhf_c",
+                "name": "7,8-Dihydrofolate",
+                "label_x": 1953.099853515625,
+                "label_y": 2447.45263671875,
+                "node_is_primary": true
+            },
+            "2076739": {
+                "node_type": "metabolite",
+                "x": 2011.8912353515625,
+                "y": 2380.734619140625,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 2026.8912353515625,
+                "label_y": 2380.734619140625,
+                "node_is_primary": false
+            },
+            "2076740": {
+                "node_type": "metabolite",
+                "x": 1846.65673828125,
+                "y": 2146.4775390625,
+                "bigg_id": "nadp_c",
+                "name": "Nicotinamide adenine dinucleotide phosphate",
+                "label_x": 1792.65673828125,
+                "label_y": 2126.152099609375,
+                "node_is_primary": false
+            },
+            "2076741": {
+                "node_type": "metabolite",
+                "x": 1820.82421875,
+                "y": 2376.9716796875,
+                "bigg_id": "nadph_c",
+                "name": "Nicotinamide adenine dinucleotide phosphate - reduced",
+                "label_x": 1793.82421875,
+                "label_y": 2415.723876953125,
+                "node_is_primary": true
+            },
+            "2076742": {
+                "node_type": "multimarker",
+                "x": 2185.138916015625,
+                "y": 2410.22265625
+            },
+            "2076743": {
+                "node_type": "midmarker",
+                "x": 2185.138916015625,
+                "y": 2430.22265625
+            },
+            "2076744": {
+                "node_type": "multimarker",
+                "x": 2185.138916015625,
+                "y": 2450.22265625
+            },
+            "2076745": {
+                "node_type": "metabolite",
+                "x": 2124.038818359375,
+                "y": 2605.772705078125,
+                "bigg_id": "gly_c",
+                "name": "Glycine",
+                "label_x": 2115.522216796875,
+                "label_y": 2662.212646484375,
+                "node_is_primary": false
+            },
+            "2076746": {
+                "node_type": "metabolite",
+                "x": 2105.138916015625,
+                "y": 2535.22265625,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 2060.138916015625,
+                "label_y": 2565.22265625,
+                "node_is_primary": false
+            },
+            "2076747": {
+                "node_type": "metabolite",
+                "x": 2374.297119140625,
+                "y": 2877.21142578125,
+                "bigg_id": "mlthf_c",
+                "name": "5,10-Methylenetetrahydrofolate",
+                "label_x": 2407.57080078125,
+                "label_y": 2905.484375,
+                "node_is_primary": true
+            },
+            "2076748": {
+                "node_type": "metabolite",
+                "x": 2095.732177734375,
+                "y": 2299.354248046875,
+                "bigg_id": "ser__L_c",
+                "name": "L-Serine",
+                "label_x": 2023.732177734375,
+                "label_y": 2329.354248046875,
+                "node_is_primary": false
+            },
+            "2076749": {
+                "node_type": "multimarker",
+                "x": 2437.603515625,
+                "y": 2414.51220703125
+            },
+            "2076750": {
+                "node_type": "midmarker",
+                "x": 2437.603515625,
+                "y": 2434.51220703125
+            },
+            "2076751": {
+                "node_type": "multimarker",
+                "x": 2437.603515625,
+                "y": 2454.51220703125
+            },
+            "2076752": {
+                "node_type": "metabolite",
+                "x": 2341.16455078125,
+                "y": 2565.344482421875,
+                "bigg_id": "co2_c",
+                "name": "CO2 CO2",
+                "label_x": 2278.16455078125,
+                "label_y": 2595.344482421875,
+                "node_is_primary": false
+            },
+            "2076753": {
+                "node_type": "metabolite",
+                "x": 2343.821533203125,
+                "y": 2310.724853515625,
+                "bigg_id": "gly_c",
+                "name": "Glycine",
+                "label_x": 2358.821533203125,
+                "label_y": 2310.724853515625,
+                "node_is_primary": false
+            },
+            "2076755": {
+                "node_type": "metabolite",
+                "x": 2510.23681640625,
+                "y": 2317.770263671875,
+                "bigg_id": "nad_c",
+                "name": "Nicotinamide adenine dinucleotide",
+                "label_x": 2484.024169921875,
+                "label_y": 2289.06005859375,
+                "node_is_primary": false
+            },
+            "2076756": {
+                "node_type": "metabolite",
+                "x": 2512.900390625,
+                "y": 2553.6220703125,
+                "bigg_id": "nadh_c",
+                "name": "Nicotinamide adenine dinucleotide - reduced",
+                "label_x": 2527.900390625,
+                "label_y": 2553.6220703125,
+                "node_is_primary": false
+            },
+            "2076757": {
+                "node_type": "metabolite",
+                "x": 2362.146240234375,
+                "y": 2611.10009765625,
+                "bigg_id": "nh4_c",
+                "name": "Ammonium",
+                "label_x": 2317.146240234375,
+                "label_y": 2641.10009765625,
+                "node_is_primary": false
+            },
+            "2076758": {
+                "node_type": "multimarker",
+                "x": 2879.20458984375,
+                "y": 2637.755859375
+            },
+            "2076759": {
+                "node_type": "midmarker",
+                "x": 2879.20458984375,
+                "y": 2617.755859375
+            },
+            "2076760": {
+                "node_type": "multimarker",
+                "x": 2879.20458984375,
+                "y": 2597.755859375
+            },
+            "2076761": {
+                "node_type": "metabolite",
+                "x": 2916.625,
+                "y": 2781.466064453125,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 2853.625,
+                "label_y": 2811.466064453125,
+                "node_is_primary": false
+            },
+            "2076763": {
+                "node_type": "metabolite",
+                "x": 2972.98681640625,
+                "y": 2498.665283203125,
+                "bigg_id": "nad_c",
+                "name": "Nicotinamide adenine dinucleotide",
+                "label_x": 3012.529541015625,
+                "label_y": 2493.43896484375,
+                "node_is_primary": false
+            },
+            "2076764": {
+                "node_type": "metabolite",
+                "x": 2959.20458984375,
+                "y": 2722.755859375,
+                "bigg_id": "nadh_c",
+                "name": "Nicotinamide adenine dinucleotide - reduced",
+                "label_x": 3000.46142578125,
+                "label_y": 2722.755859375,
+                "node_is_primary": true
+            },
+            "2076765": {
+                "node_type": "multimarker",
+                "x": 1928.099853515625,
+                "y": 2642.45263671875
+            },
+            "2076766": {
+                "node_type": "midmarker",
+                "x": 1928.099853515625,
+                "y": 2622.45263671875
+            },
+            "2076767": {
+                "node_type": "multimarker",
+                "x": 1928.099853515625,
+                "y": 2602.45263671875
+            },
+            "2076768": {
+                "node_type": "metabolite",
+                "x": 1848.099853515625,
+                "y": 2517.45263671875,
+                "bigg_id": "dtmp_c",
+                "name": "DTMP C10H13N2O8P",
+                "label_x": 1791.535888671875,
+                "label_y": 2547.45263671875,
+                "node_is_primary": false
+            },
+            "2076769": {
+                "node_type": "metabolite",
+                "x": 1848.099853515625,
+                "y": 2727.45263671875,
+                "bigg_id": "dump_c",
+                "name": "DUMP C9H11N2O8P",
+                "label_x": 1794.099853515625,
+                "label_y": 2757.45263671875,
+                "node_is_primary": false
+            },
+            "2076771": {
+                "node_type": "multimarker",
+                "x": 2371.94873046875,
+                "y": 3032.298583984375
+            },
+            "2076772": {
+                "node_type": "midmarker",
+                "x": 2371.94873046875,
+                "y": 3052.298583984375
+            },
+            "2076773": {
+                "node_type": "multimarker",
+                "x": 2371.94873046875,
+                "y": 3072.298583984375
+            },
+            "2076774": {
+                "node_type": "metabolite",
+                "x": 2369.596923828125,
+                "y": 3311.95849609375,
+                "bigg_id": "methf_c",
+                "name": "5,10-Methenyltetrahydrofolate",
+                "label_x": 2331.265380859375,
+                "label_y": 3371.89501953125,
+                "node_is_primary": true
+            },
+            "2076775": {
+                "node_type": "metabolite",
+                "x": 2291.94873046875,
+                "y": 2947.298583984375,
+                "bigg_id": "nadp_c",
+                "name": "Nicotinamide adenine dinucleotide phosphate",
+                "label_x": 2224.8203125,
+                "label_y": 2977.298583984375,
+                "node_is_primary": false
+            },
+            "2076776": {
+                "node_type": "metabolite",
+                "x": 2301.355224609375,
+                "y": 3162.001708984375,
+                "bigg_id": "nadph_c",
+                "name": "Nicotinamide adenine dinucleotide phosphate - reduced",
+                "label_x": 2211.0869140625,
+                "label_y": 3131.927978515625,
+                "node_is_primary": true
+            },
+            "2076777": {
+                "node_type": "multimarker",
+                "x": 2164.271484375,
+                "y": 3314.146484375
+            },
+            "2076778": {
+                "node_type": "midmarker",
+                "x": 2144.271484375,
+                "y": 3314.146484375
+            },
+            "2076779": {
+                "node_type": "multimarker",
+                "x": 2124.271484375,
+                "y": 3314.146484375
+            },
+            "2076780": {
+                "node_type": "metabolite",
+                "x": 1897.0653076171875,
+                "y": 3311.95849609375,
+                "bigg_id": "10fthf_c",
+                "name": "10-Formyltetrahydrofolate",
+                "label_x": 1909.9241455078127,
+                "label_y": 3355.462158203125,
+                "node_is_primary": true
+            },
+            "2076781": {
+                "node_type": "metabolite",
+                "x": 2251.459716796875,
+                "y": 3224.903564453125,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 2160.96484375,
+                "label_y": 3223.716796875,
+                "node_is_primary": false
+            },
+            "2076782": {
+                "node_type": "metabolite",
+                "x": 2019.088134765625,
+                "y": 3246.7841796875,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 2002.8881347656252,
+                "label_y": 3226.7841796875,
+                "node_is_primary": false
+            },
+            "2076807": {
+                "node_type": "multimarker",
+                "x": 2588.114013671875,
+                "y": 3380.15673828125
+            },
+            "2076808": {
+                "node_type": "midmarker",
+                "x": 2568.114013671875,
+                "y": 3380.15673828125
+            },
+            "2076809": {
+                "node_type": "multimarker",
+                "x": 2548.114013671875,
+                "y": 3380.15673828125
+            },
+            "2076810": {
+                "node_type": "metabolite",
+                "x": 2801.9052734375,
+                "y": 3311.95849609375,
+                "bigg_id": "5fthf_c",
+                "name": "5-Formyltetrahydrofolate",
+                "label_x": 2794.872607421875,
+                "label_y": 3371.433349609375,
+                "node_is_primary": true
+            },
+            "2076811": {
+                "node_type": "metabolite",
+                "x": 2457.368896484375,
+                "y": 3426.9599609375,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 2382.231689453125,
+                "label_y": 3466.9599609375,
+                "node_is_primary": false
+            },
+            "2076812": {
+                "node_type": "metabolite",
+                "x": 2719.0634765625,
+                "y": 3416.395263671875,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 2702.8634765625,
+                "label_y": 3456.395263671875,
+                "node_is_primary": false
+            },
+            "2076813": {
+                "node_type": "multimarker",
+                "x": 2570.944691269882,
+                "y": 3250.0010136292044
+            },
+            "2076814": {
+                "node_type": "midmarker",
+                "x": 2590.9442795013088,
+                "y": 3249.8726758969715
+            },
+            "2076815": {
+                "node_type": "multimarker",
+                "x": 2610.943867732733,
+                "y": 3249.744338164731
+            },
+            "2076816": {
+                "node_type": "metabolite",
+                "x": 2476.6811372323896,
+                "y": 3220.8735355186413,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 2447.4931489511396,
+                "label_y": 3201.7958987998913,
+                "node_is_primary": false
+            },
+            "2076817": {
+                "node_type": "metabolite",
+                "x": 2708.7114816310836,
+                "y": 3206.3975713614086,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 2701.485358584209,
+                "label_y": 3187.4268682364086,
+                "node_is_primary": false
+            },
+            "2076861": {
+                "node_type": "multimarker",
+                "x": 1539.8221435546875,
+                "y": 2982.7255859375
+            },
+            "2076862": {
+                "node_type": "midmarker",
+                "x": 1519.8221435546875,
+                "y": 2982.7255859375
+            },
+            "2076863": {
+                "node_type": "multimarker",
+                "x": 1499.8221435546875,
+                "y": 2982.7255859375
+            },
+            "2076864": {
+                "node_type": "metabolite",
+                "x": 1358.3822021484375,
+                "y": 2961.60400390625,
+                "bigg_id": "fgam_c",
+                "name": "N2-Formyl-N1-(5-phospho-D-ribosyl)glycinamide",
+                "label_x": 1236.6189208984374,
+                "label_y": 2961.625732421875,
+                "node_is_primary": false
+            },
+            "2076865": {
+                "node_type": "metabolite",
+                "x": 1631.877197265625,
+                "y": 2905.0771484375,
+                "bigg_id": "gar_c",
+                "name": "N1-(5-Phospho-D-ribosyl)glycinamide",
+                "label_x": 1663.6688232421875,
+                "label_y": 2908.59375,
+                "node_is_primary": false
+            },
+            "2076866": {
+                "node_type": "metabolite",
+                "x": 1414.8221435546875,
+                "y": 2902.7255859375,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 1323.3688476562502,
+                "label_y": 2906.2421875,
+                "node_is_primary": false
+            },
+            "2076867": {
+                "node_type": "metabolite",
+                "x": 1133.17236328125,
+                "y": 3302.552001953125,
+                "bigg_id": "thf_c",
+                "name": "5,6,7,8-Tetrahydrofolate",
+                "label_x": 1065.149169921875,
+                "label_y": 3351.52587890625,
+                "node_is_primary": true
+            },
+            "2076868": {
+                "node_type": "multimarker",
+                "x": 1542.173583984375,
+                "y": 3156.748779296875
+            },
+            "2076869": {
+                "node_type": "midmarker",
+                "x": 1522.173583984375,
+                "y": 3156.748779296875
+            },
+            "2076870": {
+                "node_type": "multimarker",
+                "x": 1502.173583984375,
+                "y": 3156.748779296875
+            },
+            "2076871": {
+                "node_type": "metabolite",
+                "x": 1627.173583984375,
+                "y": 3093.21044921875,
+                "bigg_id": "aicar_c",
+                "name": "5-Amino-1-(5-Phospho-D-ribosyl)imidazole-4-carboxamide",
+                "label_x": 1643.4618408203123,
+                "label_y": 3106.134033203125,
+                "node_is_primary": false
+            },
+            "2076872": {
+                "node_type": "metabolite",
+                "x": 1407.7669677734375,
+                "y": 3093.21044921875,
+                "bigg_id": "fprica_c",
+                "name": "5-Formamido-1-(5-phospho-D-ribosyl)imidazole-4-carboxamide",
+                "label_x": 1364.5669677734377,
+                "label_y": 3073.21044921875,
+                "node_is_primary": false
+            },
+            "2076874": {
+                "node_type": "multimarker",
+                "x": 1530.1497802734375,
+                "y": 3422.9580078125
+            },
+            "2076875": {
+                "node_type": "midmarker",
+                "x": 1510.1497802734375,
+                "y": 3422.9580078125
+            },
+            "2076876": {
+                "node_type": "multimarker",
+                "x": 1490.1497802734375,
+                "y": 3422.9580078125
+            },
+            "2076877": {
+                "node_type": "metabolite",
+                "x": 1378.89306640625,
+                "y": 3489.82958984375,
+                "bigg_id": "for_c",
+                "name": "Formate",
+                "label_x": 1351.89306640625,
+                "label_y": 3529.82958984375,
+                "node_is_primary": false
+            },
+            "2076878": {
+                "node_type": "metabolite",
+                "x": 1692.0849609375,
+                "y": 3486.5732421875,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 1745.8492431640625,
+                "label_y": 3502.468505859375,
+                "node_is_primary": false
+            },
+            "2076879": {
+                "node_type": "metabolite",
+                "x": 1316.431640625,
+                "y": 3472.054443359375,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 1300.2316406250002,
+                "label_y": 3452.054443359375,
+                "node_is_primary": false
+            },
+            "2076889": {
+                "node_type": "multimarker",
+                "x": 1525.7120361328125,
+                "y": 3314.31005859375
+            },
+            "2076890": {
+                "node_type": "midmarker",
+                "x": 1505.7120361328125,
+                "y": 3314.31005859375
+            },
+            "2076891": {
+                "node_type": "multimarker",
+                "x": 1485.7120361328125,
+                "y": 3314.31005859375
+            },
+            "2076892": {
+                "node_type": "metabolite",
+                "x": 1325.223876953125,
+                "y": 3269.590576171875,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 1259.7924316406252,
+                "label_y": 3289.898193359375,
+                "node_is_primary": false
+            },
+            "2076894": {
+                "node_type": "metabolite",
+                "x": 1396.0086669921875,
+                "y": 3264.881591796875,
+                "bigg_id": "udpLa4fn_c",
+                "name": "Uridine 5''-diphospho-{beta}-4-deoxy-4-formamido-L-arabinose",
+                "label_x": 1334.31689453125,
+                "label_y": 3247.445556640625,
+                "node_is_primary": false
+            },
+            "2076895": {
+                "node_type": "metabolite",
+                "x": 1638.9320068359375,
+                "y": 3267.2333984375,
+                "bigg_id": "udpLa4n_c",
+                "name": "Uridine 5''-diphospho-{beta}-4-deoxy-4-amino-L-arabinose",
+                "label_x": 1606.99765625,
+                "label_y": 3247.2333984375,
+                "node_is_primary": false
+            },
+            "2076903": {
+                "node_type": "multimarker",
+                "x": 2645.6943359375,
+                "y": 2453.3431396484375
+            },
+            "2076904": {
+                "node_type": "midmarker",
+                "x": 2645.6943359375,
+                "y": 2433.3431396484375
+            },
+            "2076905": {
+                "node_type": "multimarker",
+                "x": 2645.6943359375,
+                "y": 2413.3431396484375
+            },
+            "2076906": {
+                "node_type": "metabolite",
+                "x": 2712.53759765625,
+                "y": 2298.2010498046875,
+                "bigg_id": "2dhp_c",
+                "name": "2-Dehydropantoate",
+                "label_x": 2679.702392578125,
+                "label_y": 2269.4095458984375,
+                "node_is_primary": false
+            },
+            "2076907": {
+                "node_type": "metabolite",
+                "x": 2719.475830078125,
+                "y": 2546.0311279296875,
+                "bigg_id": "3mob_c",
+                "name": "3-Methyl-2-oxobutanoate",
+                "label_x": 2706.255859375,
+                "label_y": 2586.0093994140625,
+                "node_is_primary": false
+            },
+            "2076908": {
+                "node_type": "metabolite",
+                "x": 2691.170654296875,
+                "y": 2619.1500244140625,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 2693.2041015625,
+                "label_y": 2649.1500244140625,
+                "node_is_primary": false
+            },
+            "2076910": {
+                "node_type": "multimarker",
+                "x": 1481.4716796875,
+                "y": 2440.397705078125
+            },
+            "2076911": {
+                "node_type": "midmarker",
+                "x": 1501.4716796875,
+                "y": 2440.397705078125
+            },
+            "2076912": {
+                "node_type": "multimarker",
+                "x": 1521.4716796875,
+                "y": 2440.397705078125
+            },
+            "2076913": {
+                "node_type": "metabolite",
+                "x": 1648.4134521484375,
+                "y": 2512.136474609375,
+                "bigg_id": "adp_c",
+                "name": "ADP C10H12N5O10P2",
+                "label_x": 1621.4134521484375,
+                "label_y": 2552.136474609375,
+                "node_is_primary": false
+            },
+            "2076914": {
+                "node_type": "metabolite",
+                "x": 1346.146240234375,
+                "y": 2491.952880859375,
+                "bigg_id": "atp_c",
+                "name": "ATP C10H12N5O13P3",
+                "label_x": 1323.5223388671875,
+                "label_y": 2547.26953125,
+                "node_is_primary": true
+            },
+            "2076915": {
+                "node_type": "metabolite",
+                "x": 1213.5916748046875,
+                "y": 2440.397705078125,
+                "bigg_id": "dhpt_c",
+                "name": "Dihydropteroate",
+                "label_x": 1181.1916748046874,
+                "label_y": 2480.397705078125,
+                "node_is_primary": true
+            },
+            "2076916": {
+                "node_type": "metabolite",
+                "x": 1396.4716796875,
+                "y": 2360.397705078125,
+                "bigg_id": "glu__L_c",
+                "name": "L-Glutamate",
+                "label_x": 1386.6029785156252,
+                "label_y": 2340.397705078125,
+                "node_is_primary": false
+            },
+            "2076917": {
+                "node_type": "metabolite",
+                "x": 1699.761474609375,
+                "y": 2383.7509765625,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 1683.561474609375,
+                "label_y": 2363.7509765625,
+                "node_is_primary": false
+            },
+            "2076918": {
+                "node_type": "metabolite",
+                "x": 1651.54150390625,
+                "y": 2369.597412109375,
+                "bigg_id": "pi_c",
+                "name": "Phosphate",
+                "label_x": 1629.94150390625,
+                "label_y": 2349.597412109375,
+                "node_is_primary": false
+            },
+            "2076919": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 2245.397705078125
+            },
+            "2076920": {
+                "node_type": "midmarker",
+                "x": 1213.5916748046875,
+                "y": 2265.397705078125
+            },
+            "2076921": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 2285.397705078125
+            },
+            "2076922": {
+                "node_type": "metabolite",
+                "x": 1213.5916748046875,
+                "y": 2090.397705078125,
+                "bigg_id": "4abz_c",
+                "name": "4-Aminobenzoate",
+                "label_x": 1252.693359375,
+                "label_y": 2090.397705078125,
+                "node_is_primary": true
+            },
+            "2076923": {
+                "node_type": "metabolite",
+                "x": 1498.1864013671875,
+                "y": 2096.90283203125,
+                "bigg_id": "6hmhptpp_c",
+                "name": "6-hydroxymethyl-dihydropterin pyrophosphate",
+                "label_x": 1463.9549560546875,
+                "label_y": 2142.85205078125,
+                "node_is_primary": true
+            },
+            "2076924": {
+                "node_type": "metabolite",
+                "x": 1293.5916748046875,
+                "y": 2370.397705078125,
+                "bigg_id": "ppi_c",
+                "name": "Diphosphate",
+                "label_x": 1308.5916748046875,
+                "label_y": 2370.397705078125,
+                "node_is_primary": false
+            },
+            "2076925": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 1895.397705078125
+            },
+            "2076926": {
+                "node_type": "midmarker",
+                "x": 1213.5916748046875,
+                "y": 1915.397705078125
+            },
+            "2076927": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 1935.397705078125
+            },
+            "2076928": {
+                "node_type": "metabolite",
+                "x": 1213.5916748046875,
+                "y": 1740.397705078125,
+                "bigg_id": "4adcho_c",
+                "name": "4-amino-4-deoxychorismate",
+                "label_x": 1238.5916748046875,
+                "label_y": 1740.397705078125,
+                "node_is_primary": true
+            },
+            "2076929": {
+                "node_type": "metabolite",
+                "x": 1133.5916748046875,
+                "y": 2020.397705078125,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 1106.5916748046875,
+                "label_y": 2050.397705078125,
+                "node_is_primary": false
+            },
+            "2076930": {
+                "node_type": "metabolite",
+                "x": 1293.5916748046875,
+                "y": 2020.397705078125,
+                "bigg_id": "pyr_c",
+                "name": "Pyruvate",
+                "label_x": 1308.5916748046875,
+                "label_y": 2020.397705078125,
+                "node_is_primary": false
+            },
+            "2076931": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 1545.397705078125
+            },
+            "2076932": {
+                "node_type": "midmarker",
+                "x": 1213.5916748046875,
+                "y": 1565.397705078125
+            },
+            "2076933": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 1585.397705078125
+            },
+            "2076934": {
+                "node_type": "metabolite",
+                "x": 1213.5916748046875,
+                "y": 1390.397705078125,
+                "bigg_id": "chor_c",
+                "name": "Chorismate",
+                "label_x": 1238.5916748046875,
+                "label_y": 1390.397705078125,
+                "node_is_primary": true
+            },
+            "2076935": {
+                "node_type": "metabolite",
+                "x": 1292.3096923828125,
+                "y": 1459.11572265625,
+                "bigg_id": "gln__L_c",
+                "name": "L-Glutamine",
+                "label_x": 1307.3096923828125,
+                "label_y": 1459.11572265625,
+                "node_is_primary": false
+            },
+            "2076936": {
+                "node_type": "metabolite",
+                "x": 1293.5916748046875,
+                "y": 1670.397705078125,
+                "bigg_id": "glu__L_c",
+                "name": "L-Glutamate",
+                "label_x": 1308.5916748046875,
+                "label_y": 1670.397705078125,
+                "node_is_primary": false
+            },
+            "2076937": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 1901.90283203125
+            },
+            "2076938": {
+                "node_type": "midmarker",
+                "x": 1498.1864013671875,
+                "y": 1921.90283203125
+            },
+            "2076939": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 1941.90283203125
+            },
+            "2076940": {
+                "node_type": "metabolite",
+                "x": 1498.1864013671875,
+                "y": 1746.90283203125,
+                "bigg_id": "6hmhpt_c",
+                "name": "6-hydroxymethyl dihydropterin",
+                "label_x": 1523.1864013671875,
+                "label_y": 1746.90283203125,
+                "node_is_primary": true
+            },
+            "2076941": {
+                "node_type": "metabolite",
+                "x": 1418.1864013671875,
+                "y": 2026.90283203125,
+                "bigg_id": "amp_c",
+                "name": "AMP C10H12N5O7P",
+                "label_x": 1373.1864013671875,
+                "label_y": 2056.90283203125,
+                "node_is_primary": false
+            },
+            "2076942": {
+                "node_type": "metabolite",
+                "x": 1578.1864013671875,
+                "y": 1816.90283203125,
+                "bigg_id": "atp_c",
+                "name": "ATP C10H12N5O13P3",
+                "label_x": 1608.5028076171875,
+                "label_y": 1808.150634765625,
+                "node_is_primary": true
+            },
+            "2076943": {
+                "node_type": "metabolite",
+                "x": 1578.1864013671875,
+                "y": 2026.90283203125,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 1593.1864013671875,
+                "label_y": 2026.90283203125,
+                "node_is_primary": false
+            },
+            "2076944": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 1551.90283203125
+            },
+            "2076945": {
+                "node_type": "midmarker",
+                "x": 1498.1864013671875,
+                "y": 1571.90283203125
+            },
+            "2076946": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 1591.90283203125
+            },
+            "2076947": {
+                "node_type": "metabolite",
+                "x": 1498.1864013671875,
+                "y": 1396.90283203125,
+                "bigg_id": "dhnpt_c",
+                "name": "Dihydroneopterin",
+                "label_x": 1523.1864013671875,
+                "label_y": 1396.90283203125,
+                "node_is_primary": true
+            },
+            "2076948": {
+                "node_type": "metabolite",
+                "x": 1578.1864013671875,
+                "y": 1676.90283203125,
+                "bigg_id": "gcald_c",
+                "name": "Glycolaldehyde",
+                "label_x": 1593.1864013671875,
+                "label_y": 1676.90283203125,
+                "node_is_primary": false
+            },
+            "2076949": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 1201.90283203125
+            },
+            "2076950": {
+                "node_type": "midmarker",
+                "x": 1498.1864013671875,
+                "y": 1221.90283203125
+            },
+            "2076951": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 1241.90283203125
+            },
+            "2076952": {
+                "node_type": "metabolite",
+                "x": 1498.1864013671875,
+                "y": 1046.90283203125,
+                "bigg_id": "dhpmp_c",
+                "name": "Dihydroneopterin monophosphate",
+                "label_x": 1523.1864013671875,
+                "label_y": 1046.90283203125,
+                "node_is_primary": true
+            },
+            "2076953": {
+                "node_type": "metabolite",
+                "x": 1578.1864013671875,
+                "y": 1116.90283203125,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 1593.1864013671875,
+                "label_y": 1116.90283203125,
+                "node_is_primary": false
+            },
+            "2076954": {
+                "node_type": "metabolite",
+                "x": 1578.1864013671875,
+                "y": 1326.90283203125,
+                "bigg_id": "pi_c",
+                "name": "Phosphate",
+                "label_x": 1593.1864013671875,
+                "label_y": 1326.90283203125,
+                "node_is_primary": false
+            },
+            "2076955": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 851.90283203125
+            },
+            "2076956": {
+                "node_type": "midmarker",
+                "x": 1498.1864013671875,
+                "y": 871.90283203125
+            },
+            "2076957": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 891.90283203125
+            },
+            "2076958": {
+                "node_type": "metabolite",
+                "x": 1498.1864013671875,
+                "y": 696.90283203125,
+                "bigg_id": "ahdt_c",
+                "name": "2-Amino-4-hydroxy-6-(erythro-1,2,3-trihydroxypropyl)dihydropteridine triphosphate",
+                "label_x": 1523.1864013671875,
+                "label_y": 696.90283203125,
+                "node_is_primary": true
+            },
+            "2076959": {
+                "node_type": "metabolite",
+                "x": 1578.1864013671875,
+                "y": 766.90283203125,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 1593.1864013671875,
+                "label_y": 766.90283203125,
+                "node_is_primary": false
+            },
+            "2076960": {
+                "node_type": "metabolite",
+                "x": 1418.1864013671875,
+                "y": 976.90283203125,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 1391.1864013671875,
+                "label_y": 1006.90283203125,
+                "node_is_primary": false
+            },
+            "2076961": {
+                "node_type": "metabolite",
+                "x": 1578.1864013671875,
+                "y": 976.90283203125,
+                "bigg_id": "ppi_c",
+                "name": "Diphosphate",
+                "label_x": 1593.1864013671875,
+                "label_y": 976.90283203125,
+                "node_is_primary": false
+            },
+            "2076962": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 501.90283203125
+            },
+            "2076963": {
+                "node_type": "midmarker",
+                "x": 1498.1864013671875,
+                "y": 521.90283203125
+            },
+            "2076964": {
+                "node_type": "multimarker",
+                "x": 1498.1864013671875,
+                "y": 541.90283203125
+            },
+            "2076965": {
+                "node_type": "metabolite",
+                "x": 1418.1864013671875,
+                "y": 626.90283203125,
+                "bigg_id": "for_c",
+                "name": "Formate",
+                "label_x": 1373.1864013671875,
+                "label_y": 656.90283203125,
+                "node_is_primary": false
+            },
+            "2076966": {
+                "node_type": "metabolite",
+                "x": 1498.1864013671875,
+                "y": 346.90283203125,
+                "bigg_id": "gtp_c",
+                "name": "GTP C10H12N5O14P3",
+                "label_x": 1523.1864013671875,
+                "label_y": 316.1508483886719,
+                "node_is_primary": true
+            },
+            "2076967": {
+                "node_type": "metabolite",
+                "x": 1578.1864013671875,
+                "y": 416.90283203125,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 1593.1864013671875,
+                "label_y": 416.90283203125,
+                "node_is_primary": false
+            },
+            "2076968": {
+                "node_type": "metabolite",
+                "x": 1578.1864013671875,
+                "y": 626.90283203125,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 1593.1864013671875,
+                "label_y": 626.90283203125,
+                "node_is_primary": false
+            },
+            "2076969": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 1195.397705078125
+            },
+            "2076970": {
+                "node_type": "midmarker",
+                "x": 1213.5916748046875,
+                "y": 1215.397705078125
+            },
+            "2076971": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 1235.397705078125
+            },
+            "2076972": {
+                "node_type": "metabolite",
+                "x": 1213.5916748046875,
+                "y": 1040.397705078125,
+                "bigg_id": "3psme_c",
+                "name": "5-O-(1-Carboxyvinyl)-3-phosphoshikimate",
+                "label_x": 1238.5916748046875,
+                "label_y": 1040.397705078125,
+                "node_is_primary": true
+            },
+            "2076973": {
+                "node_type": "metabolite",
+                "x": 1293.5916748046875,
+                "y": 1320.397705078125,
+                "bigg_id": "pi_c",
+                "name": "Phosphate",
+                "label_x": 1308.5916748046875,
+                "label_y": 1320.397705078125,
+                "node_is_primary": false
+            },
+            "2076974": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 845.397705078125
+            },
+            "2076975": {
+                "node_type": "midmarker",
+                "x": 1213.5916748046875,
+                "y": 865.397705078125
+            },
+            "2076976": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 885.397705078125
+            },
+            "2076977": {
+                "node_type": "metabolite",
+                "x": 1293.5916748046875,
+                "y": 760.397705078125,
+                "bigg_id": "pep_c",
+                "name": "Phosphoenolpyruvate",
+                "label_x": 1308.5916748046875,
+                "label_y": 760.397705078125,
+                "node_is_primary": false
+            },
+            "2076978": {
+                "node_type": "metabolite",
+                "x": 1293.5916748046875,
+                "y": 970.397705078125,
+                "bigg_id": "pi_c",
+                "name": "Phosphate",
+                "label_x": 1308.5916748046875,
+                "label_y": 970.397705078125,
+                "node_is_primary": false
+            },
+            "2076979": {
+                "node_type": "metabolite",
+                "x": 1213.5916748046875,
+                "y": 690.397705078125,
+                "bigg_id": "skm5p_c",
+                "name": "Shikimate 5-phosphate",
+                "label_x": 1238.5916748046875,
+                "label_y": 690.397705078125,
+                "node_is_primary": true
+            },
+            "2076980": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 495.397705078125
+            },
+            "2076981": {
+                "node_type": "midmarker",
+                "x": 1213.5916748046875,
+                "y": 515.397705078125
+            },
+            "2076982": {
+                "node_type": "multimarker",
+                "x": 1213.5916748046875,
+                "y": 535.397705078125
+            },
+            "2076983": {
+                "node_type": "metabolite",
+                "x": 1133.5916748046875,
+                "y": 620.397705078125,
+                "bigg_id": "adp_c",
+                "name": "ADP C10H12N5O10P2",
+                "label_x": 1088.5916748046875,
+                "label_y": 650.397705078125,
+                "node_is_primary": false
+            },
+            "2076984": {
+                "node_type": "metabolite",
+                "x": 1293.5916748046875,
+                "y": 410.397705078125,
+                "bigg_id": "atp_c",
+                "name": "ATP C10H12N5O13P3",
+                "label_x": 1330.4722900390625,
+                "label_y": 408.20965576171875,
+                "node_is_primary": true
+            },
+            "2076985": {
+                "node_type": "metabolite",
+                "x": 1293.5916748046875,
+                "y": 620.397705078125,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 1308.5916748046875,
+                "label_y": 620.397705078125,
+                "node_is_primary": false
+            },
+            "2076986": {
+                "node_type": "metabolite",
+                "x": 1213.5916748046875,
+                "y": 340.397705078125,
+                "bigg_id": "skm_c",
+                "name": "Shikimate",
+                "label_x": 1215.5277099609375,
+                "label_y": 309.645751953125,
+                "node_is_primary": true
+            },
+            "2076987": {
+                "node_type": "multimarker",
+                "x": 1058.5916748046875,
+                "y": 1390.397705078125
+            },
+            "2076988": {
+                "node_type": "midmarker",
+                "x": 1038.5916748046875,
+                "y": 1390.397705078125
+            },
+            "2076989": {
+                "node_type": "multimarker",
+                "x": 1018.5916748046875,
+                "y": 1390.397705078125
+            },
+            "2076990": {
+                "node_type": "metabolite",
+                "x": 863.5916748046875,
+                "y": 1390.397705078125,
+                "bigg_id": "pphn_c",
+                "name": "Prephenate",
+                "label_x": 745.8572021484374,
+                "label_y": 1391.0125732421875,
+                "node_is_primary": true
+            },
+            "2076991": {
+                "node_type": "multimarker",
+                "x": 863.5916748046875,
+                "y": 1545.397705078125
+            },
+            "2076992": {
+                "node_type": "midmarker",
+                "x": 863.5916748046875,
+                "y": 1565.397705078125
+            },
+            "2076993": {
+                "node_type": "multimarker",
+                "x": 863.5916748046875,
+                "y": 1585.397705078125
+            },
+            "2076994": {
+                "node_type": "metabolite",
+                "x": 943.5916748046875,
+                "y": 1670.397705078125,
+                "bigg_id": "co2_c",
+                "name": "CO2 CO2",
+                "label_x": 958.5916748046875,
+                "label_y": 1670.397705078125,
+                "node_is_primary": false
+            },
+            "2076995": {
+                "node_type": "metabolite",
+                "x": 783.5916748046875,
+                "y": 1670.397705078125,
+                "bigg_id": "h2o_c",
+                "name": "H2O H2O",
+                "label_x": 738.5916748046875,
+                "label_y": 1700.397705078125,
+                "node_is_primary": false
+            },
+            "2076996": {
+                "node_type": "metabolite",
+                "x": 783.5916748046875,
+                "y": 1460.397705078125,
+                "bigg_id": "h_c",
+                "name": "H+",
+                "label_x": 756.5916748046875,
+                "label_y": 1490.397705078125,
+                "node_is_primary": false
+            },
+            "2076997": {
+                "node_type": "metabolite",
+                "x": 863.5916748046875,
+                "y": 1740.397705078125,
+                "bigg_id": "phpyr_c",
+                "name": "Phenylpyruvate",
+                "label_x": 888.5916748046875,
+                "label_y": 1740.397705078125,
+                "node_is_primary": true
+            },
+            "2076998": {
+                "node_type": "multimarker",
+                "x": 863.5916748046875,
+                "y": 1935.397705078125
+            },
+            "2076999": {
+                "node_type": "midmarker",
+                "x": 863.5916748046875,
+                "y": 1915.397705078125
+            },
+            "2077000": {
+                "node_type": "multimarker",
+                "x": 863.5916748046875,
+                "y": 1895.397705078125
+            },
+            "2077001": {
+                "node_type": "metabolite",
+                "x": 783.5916748046875,
+                "y": 2020.397705078125,
+                "bigg_id": "akg_c",
+                "name": "2-Oxoglutarate",
+                "label_x": 738.5916748046875,
+                "label_y": 2050.397705078125,
+                "node_is_primary": false
+            },
+            "2077002": {
+                "node_type": "metabolite",
+                "x": 783.5916748046875,
+                "y": 1810.397705078125,
+                "bigg_id": "glu__L_c",
+                "name": "L-Glutamate",
+                "label_x": 711.5916748046875,
+                "label_y": 1840.397705078125,
+                "node_is_primary": false
+            },
+            "2077003": {
+                "node_type": "metabolite",
+                "x": 863.5916748046875,
+                "y": 2090.397705078125,
+                "bigg_id": "phe__L_c",
+                "name": "L-Phenylalanine",
+                "label_x": 888.5916748046875,
+                "label_y": 2090.397705078125,
+                "node_is_primary": true
+            }
+        },
+        "text_labels": {
+            "2076603": {
+                "x": 2155.7255859375,
+                "y": 927.3201293945312,
+                "text": "iML1515: folate metabolism"
+            },
+            "2076605": {
+                "x": 2438.304931640625,
+                "y": 2016.8077392578125,
+                "text": "bof"
+            },
+            "2076606": {
+                "x": 2421.271484375,
+                "y": 2947.929443359375,
+                "text": "bof"
+            },
+            "2076607": {
+                "x": 1904.1392822265625,
+                "y": 3403.4501953125,
+                "text": "bof"
+            }
+        },
+        "canvas": {
+            "x": 561.8558650458984,
+            "y": 132.78023100000001,
+            "width": 2635.951773047851,
+            "height": 3731.741799015624
+        }
+    }
+]
